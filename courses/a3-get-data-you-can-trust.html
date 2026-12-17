@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 3 of 8. Write down what one row is and what counts, find the source and the person who looks after it, and take a ten-minute first look at any file.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Get data you can trust - learn ship first data product with phoebe">
+<meta property="og:description" content="Session 3 of 8. Write down what one row is and what counts, find the source and the person who looks after it, and take a ten-minute first look at any file.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/courses/a3-get-data-you-can-trust.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Get data you can trust - learn ship first data product with phoebe">
+<meta name="twitter:description" content="Session 3 of 8. Write down what one row is and what counts, find the source and the person who looks after it, and take a ten-minute first look at any file.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Session 3 · Get data you can trust - learn ship first data product with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-ship-first-data-product-with-phoebe</a> / Session 3 of 8</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Ship Your First Data Product · Session 3 of 8</div>
+    <h1>Get data <span class="accent">you can trust</span></h1>
+    <p class="sub">Two careful people can count the same file and get two different numbers. Usually nobody made a mistake. They counted different things and did not know it. In this session you write down what you count, find the person who looks after the data, and look at the file before you build on it.</p>
+    <div class="chip-row">
+      <span class="chip level">🟡 Intermediate</span>
+      <span class="chip audience">Analysts who can open a file or a query</span>
+      <span class="chip audience">Python or a spreadsheet, your choice</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · One row, the owner, a first look</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: definitions and a first look</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">In session 2 you planned ten working days and sent your request for access. Now you work on the data itself. The example is <strong>Wrenfold, a constructed bike-share company</strong>, so its people and its messages are constructed. The trips are real: Helsinki, May 2021, a 50% sample from five busy stations. You can do everything here in Python or in a spreadsheet.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> One clean table, and a short card that says what one row is, what counts, where the data comes from and who looks after it. A colleague can count from your card and get your number.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers what one row is, and what counts</span>
+      <h2>Two people, one file, two right answers</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Before you count anything, finish two sentences. "One row is one ..." and "We count it when ...". They look too simple to write down. Most arguments about numbers start because nobody did.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 356" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two real rows from the trip file. One trip from station 041 to 087 lasts 618 seconds. The other starts and ends at station 126 and lasts 26 seconds. Below, two people count the same drum of files. One counts every row and gets 13,810. The other counts trips of 60 seconds or more and gets 13,466. The gap is 344 short trips.">
+        <defs>
+          <filter id="a3aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a3aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a3aB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a3aH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a3aL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a3aS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a3aSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="150" y="60" width="130" height="32" rx="5" fill="#FFFFFF"/>
+          <rect x="286" y="60" width="110" height="32" rx="5" fill="#FFFFFF"/>
+          <rect x="402" y="60" width="110" height="32" rx="5" fill="#FFFFFF"/>
+          <rect x="518" y="60" width="110" height="32" rx="5" fill="#FFFFFF"/>
+          <rect x="150" y="100" width="130" height="32" rx="5" fill="#CFC0F2"/>
+          <rect x="286" y="100" width="110" height="32" rx="5" fill="#CFC0F2"/>
+          <rect x="402" y="100" width="110" height="32" rx="5" fill="#CFC0F2"/>
+          <rect x="518" y="100" width="110" height="32" rx="5" fill="#CFC0F2"/>
+          <path d="M30 150 L850 150" fill="none"/>
+          <g transform="translate(50 214) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#EFF7FC"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#EFF7FC"/></g>
+          <path d="M114 178 L258 178 Q268 178 268 188 L268 212 Q268 222 258 222 L142 222 L124 236 L126 222 L114 222 Q104 222 104 212 L104 188 Q104 178 114 178 Z" fill="#FFFFFF"/>
+          <path d="M388 189 L388 275 C388 287 492 287 492 275 L492 189 Z" fill="#CBE3F3"/><ellipse cx="440.0" cy="189" rx="52.0" ry="9" fill="#FFFFFF"/>
+          <path d="M380 240 L282 240" marker-end="url(#a3aAr)"/>
+          <path d="M500 240 L590 240" marker-end="url(#a3aAr)"/>
+          <g transform="translate(600 214) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#EFF7FC"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#EFF7FC"/></g>
+          <path d="M664 178 L808 178 Q818 178 818 188 L818 212 Q818 222 808 222 L692 222 L674 236 L676 222 L664 222 Q654 222 654 212 L654 188 Q654 178 664 178 Z" fill="#FFFFFF"/>
+        </g>
+        <text class="a3aH" x="30" y="28">ONE ROW IS ONE TRIP</text>
+        <text class="a3aS" x="215" y="52" text-anchor="middle">left at</text>
+        <text class="a3aS" x="341" y="52" text-anchor="middle">from</text>
+        <text class="a3aS" x="457" y="52" text-anchor="middle">to</text>
+        <text class="a3aS" x="573" y="52" text-anchor="middle">seconds</text>
+        <text class="a3aL" x="30" y="80">a ride</text>
+        <text class="a3aB" x="30" y="120">a trip?</text>
+        <text class="a3aL" x="215.0" y="79.5" text-anchor="middle">00:04</text>
+        <text class="a3aL" x="341.0" y="79.5" text-anchor="middle">041</text>
+        <text class="a3aL" x="457.0" y="79.5" text-anchor="middle">087</text>
+        <text class="a3aL" x="573.0" y="79.5" text-anchor="middle">618</text>
+        <text class="a3aL" x="215.0" y="119.5" text-anchor="middle">04:05</text>
+        <text class="a3aL" x="341.0" y="119.5" text-anchor="middle">126</text>
+        <text class="a3aL" x="457.0" y="119.5" text-anchor="middle">126</text>
+        <text class="a3aL" x="573.0" y="119.5" text-anchor="middle">26</text>
+        <text class="a3aS" x="644" y="80">to another station</text>
+        <text class="a3aS" x="644" y="120">back in the same place</text>
+        <text class="a3aL" x="116" y="204.0">I count 13,810 trips.</text>
+        <text class="a3aL" x="104" y="264">every row</text>
+        <text class="a3aS" x="104" y="281">right, by this definition</text>
+        <text class="a3aL" x="440" y="310" text-anchor="middle">the same 31 files</text>
+        <text class="a3aL" x="666" y="204.0">I count 13,466 trips.</text>
+        <text class="a3aL" x="654" y="264">60 seconds or more</text>
+        <text class="a3aS" x="654" y="281">right, by this definition</text>
+        <text class="a3aB" x="440" y="340" text-anchor="middle">The difference is 344 trips that lasted under 60 seconds.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - one set of files, two definitions, two correct counts</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>Finish the two sentences<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Here is how Wrenfold finished them, and what each choice decides.</p><table class="clean">
+          <thead><tr><th>Sentence</th><th>Wrenfold</th><th>Why it matters</th></tr></thead>
+          <tbody>
+            <tr><td>One row is one ...</td><td>trip: one bike leaving one station</td><td>Counting rows then counts trips, and not bikes or people</td></tr>
+            <tr><td>We count it when ...</td><td>it lasted 60 seconds or more</td><td>344 of 13,810 trips are left out</td></tr>
+            <tr><td>It belongs to ...</td><td>the station and the day the bike left</td><td>A trip over midnight is counted once</td></tr>
+          </tbody>
+        </table><p>The 60 seconds are our choice. A very short trip is usually a bike put straight back. Somebody else could choose 120 seconds and also be right. What matters is that the number and its rule stay together.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Let the decision choose the definition<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>When two definitions are possible, go back to your sentence from session 1. The crew lead decides how many bikes to load. A bike that was put straight back did not leave a gap, so it should not count.</p><p>A repair team may want exactly those 344 trips, because a bike that comes straight back may have a fault. That is the same file with a different question, and so it has a different definition.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>The clean table has a different row<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The trip file has one row for each trip. The table your product needs is smaller: <strong>one row for each station on each day</strong>, with the number of trips that count. For five stations and 31 days that is 155 rows.</p><p>Write both sentences on your card. Many errors begin when someone joins two tables and forgets that their rows mean different things.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Twenty minutes about 344 trips.</strong> At constructed Wrenfold, the operations planner said May had 13,810 trips in the sample. The analyst said 13,466. Each of them checked the work again and found no error. Then the analyst asked, "Do you include the ones under a minute?" The planner did. They kept both numbers, gave them two names, "all trips" and "counted trips", and wrote the rule beside each. The question has not come back.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers the source and its owner</span>
+      <h2>Go to where it is recorded, and ask who looks after it</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">The same data often lives in several places. Each copy is a little older and a little more changed. Choose the place closest to where it was first recorded, and find the person who looks after it.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two routes from a bike dock. The upper route goes from the dock to the trip system, to a nightly file, through an open door to you. The data engineer stands at the door. The lower route, in red, goes from the dock to a person who types numbers by hand into a shared sheet that is often two days old.">
+        <defs>
+          <filter id="a3bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a3bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a3bB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a3bH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a3bL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a3bR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a3bS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a3bSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <g transform="translate(34 72) scale(1.0)"><rect x="1" y="4" width="46" height="52" rx="8" fill="#FFFFFF"/><path d="M30 22 L40 22 M30 38 L40 38" stroke-width="3"/><path d="M60 22 L72 22 M60 38 L72 38" stroke-width="3"/><path d="M72 14 L92 14 C100 14 102 22 102 30 C102 38 100 46 92 46 L72 46 Z" fill="#FFFFFF"/><path d="M102 30 C112 30 114 44 128 40"/></g>
+          <path d="M170 102 L206 102" marker-end="url(#a3bAr)"/>
+          <path d="M214 71 L214 133 C214 145 294 145 294 133 L294 71 Z" fill="#CBE3F3"/><ellipse cx="254.0" cy="71" rx="40.0" ry="9" fill="#FFFFFF"/>
+          <path d="M300 102 L340 102" marker-end="url(#a3bAr)"/>
+          <path d="M348 60 L396 60 L412 76 L412 144 L348 144 Z" fill="#CFC0F2"/><path d="M396 60 L396 76 L412 76"/><path d="M360 90 L400 90" stroke="#4F6475" stroke-width="1.4"/><path d="M360 103 L386 103" stroke="#4F6475" stroke-width="1.4"/><path d="M360 116 L400 116" stroke="#4F6475" stroke-width="1.4"/><path d="M360 129 L386 129" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M420 102 L458 102" marker-end="url(#a3bAr)"/>
+          <g transform="translate(466 66) scale(1.0)"><rect x="8" y="6" width="38" height="68"/><path d="M8 6 L28 14 L28 82 L8 74 Z" fill="#EFF7FC"/><path d="M0 74 L54 74"/></g>
+          <path d="M530 102 L572 102" marker-end="url(#a3bAr)"/>
+          <g transform="translate(582 70) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#EFF7FC"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#EFF7FC"/></g>
+          <path d="M493 156 L493 208" fill="none"/>
+          <g transform="translate(471 214) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#EFF7FC"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#EFF7FC"/></g>
+          <path d="M94 188 L94 250 L148 250" fill="none" marker-end="url(#a3bAr)" stroke-dasharray="6 5" stroke="#991B1B"/>
+          <g transform="translate(158 214) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#FFFFFF"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FFFFFF"/></g>
+          <path d="M212 250 L258 250" marker-end="url(#a3bAr)" stroke="#991B1B"/>
+          <path d="M268 212 L308 212 L324 228 L324 282 L268 282 Z" fill="#FEF2F2"/><path d="M308 212 L308 228 L324 228"/><path d="M280 242 L312 242" stroke="#4F6475" stroke-width="1.4"/><path d="M280 255 L298 255" stroke="#4F6475" stroke-width="1.4"/><path d="M280 268 L312 268" stroke="#4F6475" stroke-width="1.4"/>
+          <rect x="668" y="56" width="182" height="116" rx="10" fill="#FFFFFF"/>
+        </g>
+        <text class="a3bB" x="30" y="28">CLOSE TO THE SOURCE, WITH AN OWNER</text>
+        <text class="a3bL" x="94" y="160" text-anchor="middle">bike dock</text>
+        <text class="a3bS" x="94" y="177" text-anchor="middle">records each trip</text>
+        <text class="a3bL" x="254" y="160" text-anchor="middle">trip system</text>
+        <text class="a3bB" x="380" y="160" text-anchor="middle">nightly file</text>
+        <text class="a3bS" x="380" y="177" text-anchor="middle">lands about 5:40</text>
+        <text class="a3bL" x="604" y="160" text-anchor="middle">you</text>
+        <text class="a3bL" x="493" y="302" text-anchor="middle">data engineer</text>
+        <text class="a3bS" x="493" y="319" text-anchor="middle">looks after the file</text>
+        <text class="a3bL" x="180" y="302" text-anchor="middle">typed by hand</text>
+        <text class="a3bR" x="296" y="302" text-anchor="middle">shared sheet</text>
+        <text class="a3bS" x="296" y="319" text-anchor="middle">often two days old</text>
+        <text class="a3bH" x="680" y="80.0">Ask at the door</text>
+        <text class="a3bS" x="680" y="96.0">1. Who looks after this?</text>
+        <text class="a3bS" x="680" y="111.0">2. When is it ready?</text>
+        <text class="a3bS" x="680" y="126.0">3. What may I use it for?</text>
+        <text class="a3bS" x="680" y="141.0">4. What changes soon?</text>
+        <text class="a3bS" x="680" y="156.0">5. What is strange in it?</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the nightly file is close to the source and has an owner, the sheet has neither</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Five questions for the owner<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Ask</th><th>A useful answer sounds like</th></tr></thead>
+          <tbody>
+            <tr><td>Who looks after this?</td><td>A role and a way to reach them, not only "the data team"</td></tr>
+            <tr><td>When is it ready?</td><td>"About 5:40. Some mornings later."</td></tr>
+            <tr><td>What may I use it for?</td><td>"The daily counts, inside the company."</td></tr>
+            <tr><td>What will change soon?</td><td>"We rename two columns in the autumn."</td></tr>
+            <tr><td>What is strange in it?</td><td>"Very short trips. A bike was put straight back."</td></tr>
+          </tbody>
+        </table><p>The last question saves the most time. The owner already knows things that would take you days to discover.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Ask for access with a short message<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Say four things: what it is for, which fields, for how long, and who will see it. Ask only for what the product needs. A small request is also easier to approve.</p><div class="prompt-box good"><span class="label">★ The Wrenfold message</span>Hello. I am making a page that tells the morning crew
+how many bikes five stations need each day.
+
+May I have read access to the nightly trip file?
+Fields:    trip number, time left, from station, seconds
+Not needed: anything about the rider
+How long:  four weeks, then we look at it again
+Who sees:  I see the trips. The crew sees only the
+           daily number for each station.
+
+When is the file ready, and what is strange in it?</div>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Three rules for other people's data<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <ul><li><strong>Do not take personal data you do not need.</strong> Names, phone numbers and card numbers do not help you count bikes. If a file includes them, ask for a version without them.</li><li><strong>Never put company data in a public place.</strong> That includes a public code folder, a free online converter and a personal account. Streamlit, a tool for making data pages, says: "if your repo is private your app will be private and if your repo is public your app will be public". (A repo, or repository, is the folder that holds your code.)</li><li><strong>If you are not sure, ask first.</strong> Your company has someone who answers for data protection. Build on public data while you wait.</li></ul>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Four columns out of six.</strong> Security people have a name for asking only for what you need: least privilege. The NIST glossary, from the United States standards institute, describes it as "the minimum necessary to accomplish assigned tasks". Try it on our practice file. It has six columns: trip number, time left, from station, to station, seconds and metres. The question "how many bikes leave each station?" needs four of them. Where the bike went, and how far, can stay behind.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers the first look</span>
+      <h2>Ten minutes with any new file</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Look at the file before you calculate anything. Four looks are enough for a first meeting: how many rows, what the ids look like, how old it is, and where it is empty.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 378" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four looks. Rows: the public May 2021 file has 814,676 rows but only 407,338 different ones, shown as two bars to scale. Ids: 030 goes into a tool that reads numbers and comes out as 30, which matches nothing. Time: the 8 May file runs from 00:12 to 23:48. Empty cells: none in 351 rows by 6 columns.">
+        <defs>
+          <filter id="a3cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a3cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a3cA { font: 700 11px Inter, sans-serif; fill: #143F5E; }
+          .a3cB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a3cH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a3cL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a3cN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a3cR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a3cS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a3cSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="30" y="44" width="360" height="34" rx="6" fill="#CBE3F3"/>
+          <rect x="30" y="88" width="180" height="34" rx="6" fill="#CFC0F2"/>
+          <path d="M474 48 L516 48 L532 64 L532 120 L474 120 Z" fill="#FFFFFF"/><path d="M516 48 L516 64 L532 64"/>
+          <path d="M540 84 L572 84" marker-end="url(#a3cAr)"/>
+          <g transform="translate(580 50) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#FFFFFF"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M656 84 L688 84" marker-end="url(#a3cAr)"/>
+          <path d="M696 48 L738 48 L754 64 L754 120 L696 120 Z" fill="#FEF2F2"/><path d="M738 48 L738 64 L754 64"/>
+          <path d="M30 170 L850 170" fill="none"/>
+          <path d="M440 24 L440 346" fill="none"/>
+          <path d="M30 266 L400 266" fill="none"/>
+          <path d="M30 258 L30 274" fill="none"/>
+          <path d="M400 258 L400 274" fill="none"/>
+          <rect x="33" y="236" width="364" height="22" rx="6" fill="#CBE3F3"/>
+          <rect x="470" y="216" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="514" y="216" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="558" y="216" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="602" y="216" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="646" y="216" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="690" y="216" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="470" y="240" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="514" y="240" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="558" y="240" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="602" y="240" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="646" y="240" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="690" y="240" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="470" y="264" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="514" y="264" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="558" y="264" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="602" y="264" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="646" y="264" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="690" y="264" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="470" y="288" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="514" y="288" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="558" y="288" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="602" y="288" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="646" y="288" width="38" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="690" y="288" width="38" height="18" rx="6" fill="#EFF7FC"/>
+        </g>
+        <text class="a3cB" x="30" y="28">1 · ROWS, AND DIFFERENT ROWS</text>
+        <text class="a3cL" x="44" y="66">814,676 rows</text>
+        <text class="a3cL" x="44" y="110">407,338 different</text>
+        <text class="a3cN" x="30" y="148">The public file for May 2021. Half, exactly.</text>
+        <text class="a3cH" x="470" y="28">2 · IDS ARE TEXT</text>
+        <text class="a3cA" x="503" y="94" text-anchor="middle">030</text>
+        <text class="a3cR" x="725" y="94" text-anchor="middle">30</text>
+        <text class="a3cR" x="768" y="80">matches</text>
+        <text class="a3cR" x="768" y="96">no station</text>
+        <text class="a3cN" x="470" y="148">A tool that reads numbers drops the first zero.</text>
+        <text class="a3cH" x="30" y="200">3 · OLDEST AND NEWEST</text>
+        <text class="a3cA" x="30" y="226">00:12</text>
+        <text class="a3cA" x="400" y="226" text-anchor="end">23:48</text>
+        <text class="a3cS" x="30" y="292">midnight</text>
+        <text class="a3cS" x="400" y="292" text-anchor="end">midnight</text>
+        <text class="a3cN" x="30" y="328">The file for 8 May covers the whole day.</text>
+        <text class="a3cH" x="470" y="200">4 · EMPTY CELLS</text>
+        <text class="a3cL" x="750" y="250">351 rows,</text>
+        <text class="a3cL" x="750" y="268">6 columns,</text>
+        <text class="a3cL" x="750" y="286">0 empty</text>
+        <text class="a3cN" x="470" y="328">An empty cell is a question for the owner.</text>
+        <text class="a3cN" x="30" y="362">Real files. Looks 3 and 4 use the practice file for 8 May 2021, a 50% sample.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - four quick looks, and the first one found every row twice</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Four looks, in either tool<span class="mini">4 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Choose the column that fits you. The results are the same.</p><table class="clean">
+          <thead><tr><th>Look</th><th>In Python</th><th>In a spreadsheet</th><th>8 May</th></tr></thead>
+          <tbody>
+            <tr><td>Rows against different rows</td><td><code>len(trips)</code>, then <code>trips["trip_id"].nunique()</code></td><td>Count the trip numbers, then count the unique ones</td><td>351 and 351</td></tr>
+            <tr><td>Ids are text</td><td>Look at <code>trips["from_station"]</code>: you should see 030</td><td>The ids keep their zeros and sit on the left of the cell</td><td>030 is there</td></tr>
+            <tr><td>Oldest and newest</td><td><code>.min()</code> and <code>.max()</code> of <code>left_at</code></td><td>Sort by time, and read the first and the last row</td><td>00:12 and 23:48</td></tr>
+            <tr><td>Empty cells</td><td><code>trips.isna().sum()</code></td><td>Filter each column for blanks</td><td>0</td></tr>
+          </tbody>
+        </table><p>Write the four results down with the date. This is you, looking once. In <a href="a5-catch-the-bad-morning.html">session 5</a> you choose checks that look every morning.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Read ids as text from the first line<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p><strong>In Python.</strong> This is how the starter product reads one day. If there is no file it returns nothing. If there is one, it keeps both station columns as text and turns <code>left_at</code> into a real time.</p><pre><code>def read_day(day):
+    path = HERE / "data" / f"{day}.csv"
+    if not path.exists():
+        return None
+    # Station ids are text. As numbers, 030 becomes 30 and matches nothing.
+    return pd.read_csv(path, dtype={"from_station": str, "to_station": str}, parse_dates=["left_at"])</code></pre><p><strong>In a spreadsheet.</strong> Do not double-click the file. Use the import command instead, and set the two station columns to text before you finish. In Google Sheets, turn off the automatic conversion of numbers and dates. If you already see 30, import it again. Changing the format afterwards does not bring the zero back.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>The spreadsheet route: one week as a pivot<span class="mini">5 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Use <code>spreadsheet-one-week.csv</code> from the starter folder. It holds 1 to 7 May 2021 and has 2,298 trips.</p><ol><li>Import it with the station columns as text.</li><li>Add a column called "day": the first ten characters of left_at.</li><li>Count the trip numbers, and then the unique ones. Both are 2,298.</li><li>Make a pivot table: from_station in the rows, day in the columns, count of trip_id in the middle. The total is 2,298.</li><li>Filter it to 60 seconds or more. The total becomes 2,246.</li></ol><table class="clean">
+          <thead><tr><th>Station</th><th>All trips</th><th>Under 60 seconds</th><th>Counted</th></tr></thead>
+          <tbody>
+            <tr><td>030</td><td>632</td><td>14</td><td>618</td></tr>
+            <tr><td>113</td><td>468</td><td>10</td><td>458</td></tr>
+            <tr><td>126</td><td>434</td><td>4</td><td>430</td></tr>
+            <tr><td>021</td><td>384</td><td>8</td><td>376</td></tr>
+            <tr><td>041</td><td>380</td><td>16</td><td>364</td></tr>
+            <tr><td><strong>All five</strong></td><td><strong>2,298</strong></td><td><strong>52</strong></td><td><strong>2,246</strong></td></tr>
+          </tbody>
+        </table><p>All 52 short trips ended at the station where they started. That supports our rule. One trip in the same week lasted 94,021 seconds, which is more than 26 hours. We kept it, because the bike did leave the station.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Every row, exactly twice.</strong> The public Helsinki trip file for May 2021 gives no warning when you open it. We counted its rows: 814,676. Then we counted the different rows: 407,338. Every row is there two times, and nothing in the file says so. One small comparison, in the first ten minutes, is the difference between the true number of trips and double.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Your definition card and your first look</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Use your own data if you have permission. If you are still waiting, use one day from the <a href="https://github.com/phoebefu6/learn-ship-first-data-product-with-phoebe/tree/main/starter">starter folder</a>, or its one-week file for a spreadsheet. The message in step 1 is for your real data in both cases.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 268" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four steps. You send a short message to the data owner, who opens the door. You look at the file for ten minutes. You write the definition card. A partner counts from your card, and both of you reach the same number.">
+        <defs>
+          <filter id="a3dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a3dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a3dB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a3dI { font: 400 11px Inter, sans-serif; fill: #152735; }
+          .a3dL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a3dN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a3dS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a3dSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <g transform="translate(34 96) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#EFF7FC"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#EFF7FC"/></g>
+          <path d="M74 44 L138 44 Q148 44 148 54 L148 70 Q148 80 138 80 L102 80 L84 94 L86 80 L74 80 Q64 80 64 70 L64 54 Q64 44 74 44 Z" fill="#FFFFFF"/>
+          <path d="M88 130 L122 130" marker-end="url(#a3dAr)"/>
+          <g transform="translate(132 88) scale(1.0)"><rect x="8" y="6" width="38" height="68"/><path d="M8 6 L28 14 L28 82 L8 74 Z" fill="#EFF7FC"/><path d="M0 74 L54 74"/></g>
+          <path d="M202 130 L244 130" marker-end="url(#a3dAr)"/>
+          <rect x="256" y="80" width="150" height="92" rx="8" fill="#FFFFFF"/><path d="M256 98 L406 98"/><circle cx="267" cy="89" r="2"/><circle cx="276" cy="89" r="2"/>
+          <rect x="270" y="108" width="120" height="12" rx="6" fill="#EFF7FC"/>
+          <rect x="270" y="128" width="120" height="12" rx="6" fill="#EFF7FC"/>
+          <rect x="270" y="148" width="60" height="12" rx="6" fill="#FEF2F2"/>
+          <path d="M416 130 L458 130" marker-end="url(#a3dAr)"/>
+          <path d="M472 76 L536 76 L552 92 L552 176 L472 176 Z" fill="#CFC0F2"/><path d="M536 76 L536 92 L552 92"/><path d="M484 106 L540 106" stroke="#4F6475" stroke-width="1.4"/><path d="M484 119 L526 119" stroke="#4F6475" stroke-width="1.4"/><path d="M484 132 L540 132" stroke="#4F6475" stroke-width="1.4"/><path d="M484 145 L526 145" stroke="#4F6475" stroke-width="1.4"/><path d="M484 158 L540 158" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M562 130 L604 130" marker-end="url(#a3dAr)"/>
+          <g transform="translate(620 100) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#EFF7FC"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#EFF7FC"/></g>
+          <g transform="translate(780 100) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#EFF7FC"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#EFF7FC"/></g>
+          <path d="M692 121 L692 157 C692 169 752 169 752 157 L752 121 Z" fill="#CBE3F3"/><ellipse cx="722.0" cy="121" rx="30.0" ry="9" fill="#FFFFFF"/>
+          <path d="M650 44 L714 44 Q724 44 724 54 L724 68 Q724 78 714 78 L678 78 L660 92 L662 78 L650 78 Q640 78 640 68 L640 54 Q640 44 650 44 Z" fill="#FFFFFF"/>
+          <path d="M790 44 L854 44 Q864 44 864 54 L864 68 Q864 78 854 78 L818 78 L800 92 L802 78 L790 78 Q780 78 780 68 L780 54 Q780 44 790 44 Z" fill="#FFFFFF"/>
+        </g>
+        <text class="a3dI" x="76" y="66.0">May I?</text>
+        <text class="a3dL" x="112" y="198" text-anchor="middle">Message the owner</text>
+        <text class="a3dS" x="112" y="216" text-anchor="middle">4 min</text>
+        <text class="a3dL" x="331" y="198" text-anchor="middle">First look</text>
+        <text class="a3dS" x="331" y="216" text-anchor="middle">10 min</text>
+        <text class="a3dB" x="512" y="198" text-anchor="middle">Definition card</text>
+        <text class="a3dS" x="512" y="216" text-anchor="middle">5 min</text>
+        <text class="a3dI" x="652" y="65.0">13,466</text>
+        <text class="a3dI" x="792" y="65.0">13,466</text>
+        <text class="a3dL" x="722" y="198" text-anchor="middle">A partner counts too</text>
+        <text class="a3dS" x="722" y="216" text-anchor="middle">3 min</text>
+        <text class="a3dN" x="30" y="248">If the two numbers differ, the card is missing a sentence.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the card works when another person reaches your number</figcaption>
+    </figure>
+
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Write the access message.</strong> Four minutes. Four facts: purpose, fields, how long, who sees it. Then cross out every field that your question does not need. Use the Wrenfold message in Part 2 as a pattern.</p>
+      </div>
+      <div class="step">
+        <p><strong>Take the ten-minute look.</strong> Ten minutes. Do the four looks and write down each result. Do not repair anything yet. When something is strange, write a question for the owner beside it.</p>
+        <div class="prompt-box good"><span class="label">★ The look at 8 May, filled in</span>File:          2021-05-08.csv
+Rows:          351      Different trips: 351
+Station ids:   text, 030 keeps its zero
+Oldest:        00:12    Newest: 23:48
+Empty cells:   0
+Ask the owner: why do some trips last under a minute?</div>
+      </div>
+      <div class="step">
+        <p><strong>Write the definition card.</strong> Five minutes. Eight short lines. If you do not know one, write "unknown, ask" and the role you will ask.</p>
+        <div class="prompt-box good"><span class="label">★ The Wrenfold card</span>Table:       counted trips by station and day
+One row:     one station on one day
+We count:    trips that lasted 60 seconds or more
+Day:         the day the bike left the station
+Source:      the nightly trip file, about 5:40
+Looked after by: the data engineer
+May be used: inside the company, daily counts only
+Check:       1 to 31 May 2021 gives 13,466</div>
+      </div>
+      <div class="step">
+        <p><strong>Let a partner count.</strong> Three minutes. Give your partner the card and the file, and say nothing. Do they reach your number? Each question they ask is a line missing from the card. If your data is not here yet, they read the card and say what they would count.</p>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A definition that defines nothing</span>Trips: the number of trips.
+Source: the database.
+Owner: the data team.
+
+Does a trip of 26 seconds count? Who do you call?</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 4</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Send the access message, if you have not sent it. Write the date of the answer into your plan.</li>
+      <li>Make the clean table from at least three days of data. For Wrenfold that is one row for each station on each day.</li>
+      <li>Show the card to the person who asks the question. Ask, "Is this what you mean by the word?"</li>
+      <li>Save the card beside the table, in the same folder. A definition that lives in an old message is hard to find.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and session 3 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">1 · You count 13,466 trips. A colleague counts 13,810 in the same files. What is the best first step?</p>
+      <button class="qopt" type="button">A · Compare what each of you counted as a trip</button>
+      <button class="qopt" type="button">B · Run your own query again to look for the error</button>
+      <button class="qopt" type="button">C · Use the larger number, because it leaves nothing out</button>
+      <button class="qopt" type="button">D · Ask a manager to decide which number is official</button>
+      <p class="qwhy">Both can be right. The 344 trips between them lasted under 60 seconds. When you compare the definitions first, you often do not need to look for an error at all.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">2 · Which request for access is the data engineer most able to approve today?</p>
+      <button class="qopt" type="button">A · "Full access to the trip system, so that I do not have to ask again"</button>
+      <button class="qopt" type="button">B · "A copy of everything from May. I will work out what I need"</button>
+      <button class="qopt" type="button">C · "Read access to four fields for four weeks. The crew sees only daily counts"</button>
+      <button class="qopt" type="button">D · "The same access as the last analyst, please"</button>
+      <p class="qwhy">It says which fields, how long and who sees the result. The engineer can judge it in a minute. The other three ask for more than the task needs, or do not say what that is.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">3 · You open a new file and three of your five stations have no trips. The file has the usual number of rows. What do you look at first?</p>
+      <button class="qopt" type="button">A · Whether those three stations were closed that day</button>
+      <button class="qopt" type="button">B · Whether the file is too large for the tool</button>
+      <button class="qopt" type="button">C · Whether you should use the busiest two stations only</button>
+      <button class="qopt" type="button">D · Whether the ids lost a zero when the file was read</button>
+      <p class="qwhy">The usual number of rows means that the trips are there. If 030, 041 and 021 were read as 30, 41 and 21, they match nothing in your station list. Read the column as text and look again.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Trips, short trips and the one-week table</span><span class="note">Computed from HSL Helsinki trips, May 2021, CC BY 4.0: a 50% sample of the five busiest stations</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Every row twice in the public file</span><span class="note">Counted by us in the published May 2021 file: 814,676 rows, 407,338 different</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Asking only for what you need</span><span class="note">NIST glossary, least privilege, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">A public code folder makes a public app</span><span class="note">Streamlit documentation, share your app, read at source</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">The 60-second rule</span><span class="note">Our own choice for this product, not a standard</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Wrenfold, its people and its messages</span><span class="note">Constructed for teaching</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Session 3 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>One row is one ...</b><span>Finish the sentence before you count.</span></div>
+      <div class="cheat-item"><b>We count it when ...</b><span>Keep the rule and the number together.</span></div>
+      <div class="cheat-item"><b>Close to the source</b><span>And a role that looks after it.</span></div>
+      <div class="cheat-item"><b>Ask for less</b><span>Purpose, fields, how long, who sees it.</span></div>
+      <div class="cheat-item"><b>Ids are text</b><span>030 must stay 030, from the first line.</span></div>
+      <div class="cheat-item"><b>The first look</b><span>Rows, ids, oldest and newest, empty cells.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>You have a table you can explain. Today you made it by hand. Session 4 turns that work into a job that runs without you.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Session 3 of 8 · learn-ship-first-data-product-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="a2-cut-it-to-two-weeks.html">← Prev: Cut it to two weeks</a> &nbsp;·&nbsp; <a href="a4-make-it-run-without-you.html">Next: Make it run without you →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

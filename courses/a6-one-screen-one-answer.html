@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 6 of 8. Build one page with the answer first and its date beside it, give it a not-ready state, and watch one person use it for five minutes.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="One screen, one answer - learn ship first data product with phoebe">
+<meta property="og:description" content="Session 6 of 8. Build one page with the answer first and its date beside it, give it a not-ready state, and watch one person use it for five minutes.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/courses/a6-one-screen-one-answer.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="One screen, one answer - learn ship first data product with phoebe">
+<meta name="twitter:description" content="Session 6 of 8. Build one page with the answer first and its date beside it, give it a not-ready state, and watch one person use it for five minutes.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Session 6 · One screen, one answer - learn ship first data product with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-ship-first-data-product-with-phoebe</a> / Session 6 of 8</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Ship Your First Data Product · Session 6 of 8</div>
+    <h1>One screen, <span class="accent">one answer</span></h1>
+    <p class="sub">Your job works and your checks speak. Now a person needs to see the answer, perhaps on a phone, beside a van, with cold hands. They will give the page about five seconds. This session builds a page for those five seconds, and then tests it by watching one person use it.</p>
+    <div class="chip-row">
+      <span class="chip level">🟡 Intermediate</span>
+      <span class="chip audience">Anyone with an answer and no page yet</span>
+      <span class="chip audience">No design experience needed</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Answer, date, one test</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: a page tested with one person</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">In session 5 you wrote five checks and one honest message. Today both get a page. So your page has two states to design: a normal morning, and a morning when today's numbers are not ready. The example is <strong>Wrenfold, a constructed bike-share company</strong>. Its trips are real: Helsinki, May 2021. You can build the page in Python or in a spreadsheet. Both are good first products.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A working page with one answer, the date it is for and a not-ready state, tested by one person while you said nothing. Plus one thing you fixed because of what you saw.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers what goes on the page</span>
+      <h2>The answer comes first</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Think of the person at the moment they open the page. What do they need in five seconds? Put that at the top, in the largest type. Then look at everything else and ask whether it can go.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 342" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two screens. The first is full of dials, charts and tables, and the person in front of it has to search. The second shows five stations sorted by size: Itämerentori 101, Pasila railway station 85, Kalasatama 69, Ympyrätalo 58 and Töölönlahdenkatu 51. The person in front of it can start to load the van.">
+        <defs>
+          <filter id="a6aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6aB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a6aH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a6aI { font: 400 11px Inter, sans-serif; fill: #152735; }
+          .a6aN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a6aR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a6aS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+          .a6aV { font: 800 18px Inter, sans-serif; fill: #143F5E; }
+        </style>
+        <g filter="url(#a6aSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="30" y="42" width="300" height="218" rx="8" fill="#FFFFFF"/><path d="M30 60 L330 60"/><circle cx="41" cy="51" r="2"/><circle cx="50" cy="51" r="2"/>
+          <g transform="translate(42 66) scale(0.72)"><circle cx="35" cy="35" r="23" fill="#FFFFFF"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <g transform="translate(100 66) scale(0.72)"><circle cx="35" cy="35" r="23" fill="#FFFFFF"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <g transform="translate(158 66) scale(0.72)"><circle cx="35" cy="35" r="23" fill="#FFFFFF"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <rect x="222" y="90" width="12" height="22" rx="6" fill="#CBE3F3"/>
+          <rect x="241" y="78" width="12" height="34" rx="6" fill="#CBE3F3"/>
+          <rect x="260" y="96" width="12" height="16" rx="6" fill="#CBE3F3"/>
+          <rect x="279" y="72" width="12" height="40" rx="6" fill="#CBE3F3"/>
+          <rect x="298" y="84" width="12" height="28" rx="6" fill="#CBE3F3"/>
+          <path d="M44 128 L316 128" fill="none"/>
+          <path d="M46 178 L66 158 L86 168 L106 146 L126 162 L146 150 L166 172" fill="none"/>
+          <path d="M46 184 L166 184" fill="none"/>
+          <path d="M188 151 L188 177 C188 189 232 189 232 177 L232 151 Z" fill="#CBE3F3"/><ellipse cx="210.0" cy="151" rx="22.0" ry="9" fill="#FFFFFF"/>
+          <path d="M250 138 L290 138 L306 154 L306 190 L250 190 Z" fill="#FFFFFF"/><path d="M290 138 L290 154 L306 154"/><path d="M262 168 L294 168" stroke="#4F6475" stroke-width="1.4"/><path d="M262 181 L280 181" stroke="#4F6475" stroke-width="1.4"/>
+          <rect x="46" y="202" width="36" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="92" y="202" width="36" height="18" rx="6" fill="#CBE3F3"/>
+          <rect x="138" y="202" width="36" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="184" y="202" width="36" height="18" rx="6" fill="#CBE3F3"/>
+          <rect x="230" y="202" width="36" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="276" y="202" width="36" height="18" rx="6" fill="#CBE3F3"/>
+          <rect x="46" y="230" width="36" height="18" rx="6" fill="#CBE3F3"/>
+          <rect x="92" y="230" width="36" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="138" y="230" width="36" height="18" rx="6" fill="#CBE3F3"/>
+          <rect x="184" y="230" width="36" height="18" rx="6" fill="#EFF7FC"/>
+          <rect x="230" y="230" width="36" height="18" rx="6" fill="#CBE3F3"/>
+          <rect x="276" y="230" width="36" height="18" rx="6" fill="#EFF7FC"/>
+          <g transform="translate(352 150) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#FFFFFF"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FFFFFF"/></g>
+          <path d="M354 92 L418 92 Q428 92 428 102 L428 116 Q428 126 418 126 L382 126 L364 140 L366 126 L354 126 Q344 126 344 116 L344 102 Q344 92 354 92 Z" fill="#FFFFFF"/>
+          <rect x="462" y="42" width="300" height="218" rx="8" fill="#F4F0FD"/><path d="M462 60 L762 60"/><circle cx="473" cy="51" r="2"/><circle cx="482" cy="51" r="2"/>
+          <rect x="478" y="98" width="96.96" height="22" rx="6" fill="#CFC0F2"/>
+          <rect x="478" y="129" width="81.6" height="22" rx="6" fill="#CFC0F2"/>
+          <rect x="478" y="160" width="66.24" height="22" rx="6" fill="#CFC0F2"/>
+          <rect x="478" y="191" width="55.68" height="22" rx="6" fill="#CFC0F2"/>
+          <rect x="478" y="222" width="48.96" height="22" rx="6" fill="#CFC0F2"/>
+          <g transform="translate(794 150) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CFC0F2"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CFC0F2"/></g>
+        </g>
+        <text class="a6aR" x="30" y="28">EVERYTHING WE KNOW</text>
+        <text class="a6aI" x="356" y="113.0">Where?</text>
+        <text class="a6aR" x="374" y="238" text-anchor="middle">searches</text>
+        <text class="a6aB" x="462" y="28">ONE ANSWER</text>
+        <text class="a6aH" x="478" y="84">Bikes needed today, by station</text>
+        <text class="a6aV" x="580.96" y="114">101</text>
+        <text class="a6aS" x="626" y="113">Itämerentori</text>
+        <text class="a6aV" x="565.6" y="145">85</text>
+        <text class="a6aS" x="626" y="144">Pasila railway station</text>
+        <text class="a6aV" x="550.24" y="176">69</text>
+        <text class="a6aS" x="626" y="175">Kalasatama (M)</text>
+        <text class="a6aV" x="539.68" y="207">58</text>
+        <text class="a6aS" x="626" y="206">Ympyrätalo</text>
+        <text class="a6aV" x="532.96" y="238">51</text>
+        <text class="a6aS" x="626" y="237">Töölönlahdenkatu</text>
+        <text class="a6aB" x="816" y="238" text-anchor="middle">loads the van</text>
+        <text class="a6aN" x="30" y="296">9 May 2021, the average of the last three days. Real trips, a 50% sample.</text>
+        <text class="a6aN" x="30" y="318">Sorted by size, because the crew loads the largest number first.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the same data, and only one page that can be read beside a van</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>Keep it or move it<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Write down every item you want on the page. Keep an item only when the person would act differently because of it.</p><table class="clean">
+          <thead><tr><th>Item</th><th>Does it change the van?</th><th>Decision</th></tr></thead>
+          <tbody>
+            <tr><td>Bikes for each of five stations</td><td>Yes</td><td>First, in large type</td></tr>
+            <tr><td>The day it is for</td><td>Yes, an old day means caution</td><td>Beside the answer</td></tr>
+            <tr><td>Trips by hour</td><td>No</td><td>Goes</td></tr>
+            <tr><td>Total trips this month</td><td>No</td><td>Goes</td></tr>
+            <tr><td>A filter for dates</td><td>No, they only need today</td><td>Goes</td></tr>
+          </tbody>
+        </table><p>Keep what you removed on your "not now" list from session 2. If a user asks for an item twice, look at it again.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>The page is very little code<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Streamlit is a free Python tool that turns a script into a web page. These two lines from the starter's <code>app.py</code> show the whole answer. The job has already sorted the rows by size.</p><pre><code>for row in answer.itertuples():
+    st.metric(row.name, row.bikes)</code></pre><p>The page only reads the answer that the job saved. It does not calculate anything. So the page opens quickly, and everyone sees the same numbers.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>When one screen is not enough<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Some questions need a chart, for example when the person must see a direction over time. Choose one chart and write its message as the title. Charts, colour and layout are in <a href="https://phoebefu6.github.io/learn-dashboard-design-with-phoebe/">Dashboard Design</a>. A second question from a second person usually needs a second page.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>True, interesting, and removed.</strong> The analyst at constructed Wrenfold first added a chart of trips by hour. The finding was real: in May 2021 the busiest hour at these five stations was 16:00, with 1,384 trips in our sample. The analyst liked it. Then they imagined the crew lead at 7:00 with a van to load. Nothing about 16:00 would change the load. The chart went to the "not now" list, and the five numbers moved to the top.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers date, method and the not-ready state</span>
+      <h2>Show how fresh it is</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A number without a date asks for trust that it has not earned. Put four small facts close to the answer: the day it is for, how it is worked out, when it was updated, and who to tell when it looks wrong.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 356" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two states of the same page. On the left, a normal morning with the title, the day it is for, the method, the update time, five numbers and a line on who to tell. On the right, a morning when the file stopped early. A message replaces the date line and says that today is not ready, why, and that this is the answer for 8 May.">
+        <defs>
+          <filter id="a6bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="12" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6bA { font: 700 11px Inter, sans-serif; fill: #143F5E; }
+          .a6bB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a6bH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a6bI { font: 400 11px Inter, sans-serif; fill: #152735; }
+          .a6bL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a6bN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a6bS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a6bSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="30" y="42" width="290" height="264" rx="8" fill="#FFFFFF"/><path d="M30 60 L320 60"/><circle cx="41" cy="51" r="2"/><circle cx="50" cy="51" r="2"/>
+          <rect x="42" y="93" width="140" height="27" rx="6" fill="#CFC0F2"/>
+          <path d="M46 274 L304 274" fill="none"/>
+          <path d="M326 80 L344 80" fill="none"/>
+          <path d="M326 106 L344 106" fill="none"/>
+          <path d="M326 132 L344 132" fill="none"/>
+          <path d="M326 150 L344 150" fill="none"/>
+          <path d="M326 222 L344 222" fill="none"/>
+          <path d="M326 289 L344 289" fill="none"/>
+          <rect x="540" y="42" width="310" height="264" rx="8" fill="#FFFFFF"/><path d="M540 60 L850 60"/><circle cx="551" cy="51" r="2"/><circle cx="560" cy="51" r="2"/>
+          <rect x="552" y="96" width="286" height="68" rx="6" fill="#CFC0F2"/>
+          <path d="M556 274 L834 274" fill="none"/>
+        </g>
+        <text class="a6bH" x="30" y="28">A NORMAL MORNING</text>
+        <text class="a6bH" x="46" y="84">Bikes needed today, by station</text>
+        <text class="a6bB" x="54" y="110.0">For 2021-05-09.</text>
+        <text class="a6bS" x="46" y="136">Average of the last three days.</text>
+        <text class="a6bS" x="46" y="154">Updated at 06:15.</text>
+        <text class="a6bL" x="46" y="184">Itämerentori</text>
+        <text class="a6bA" x="300" y="184" text-anchor="end">101</text>
+        <text class="a6bL" x="46" y="204">Pasila railway station</text>
+        <text class="a6bA" x="300" y="204" text-anchor="end">85</text>
+        <text class="a6bL" x="46" y="224">Kalasatama (M)</text>
+        <text class="a6bA" x="300" y="224" text-anchor="end">69</text>
+        <text class="a6bL" x="46" y="244">Ympyrätalo</text>
+        <text class="a6bA" x="300" y="244" text-anchor="end">58</text>
+        <text class="a6bL" x="46" y="264">Töölönlahdenkatu</text>
+        <text class="a6bA" x="300" y="264" text-anchor="end">51</text>
+        <text class="a6bS" x="46" y="293">Something looks wrong? Tell ...</text>
+        <text class="a6bL" x="352" y="84">what it answers</text>
+        <text class="a6bB" x="352" y="110">the day it is for</text>
+        <text class="a6bL" x="352" y="136">how it is worked out</text>
+        <text class="a6bL" x="352" y="154">when it was updated</text>
+        <text class="a6bL" x="352" y="226">the answer</text>
+        <text class="a6bL" x="352" y="293">who to tell</text>
+        <text class="a6bB" x="540" y="28">NOT READY</text>
+        <text class="a6bH" x="556" y="84">Bikes needed today, by station</text>
+        <text class="a6bI" x="564" y="119.0">Today's numbers are not ready. The file stops</text>
+        <text class="a6bI" x="564" y="134.0">at 13:56, so the day is not complete. This is the</text>
+        <text class="a6bI" x="564" y="149.0">answer for 2021-05-08.</text>
+        <text class="a6bL" x="556" y="188">Itämerentori</text>
+        <text class="a6bA" x="830" y="188" text-anchor="end">87</text>
+        <text class="a6bL" x="556" y="207">Pasila railway station</text>
+        <text class="a6bA" x="830" y="207" text-anchor="end">71</text>
+        <text class="a6bL" x="556" y="226">Kalasatama (M)</text>
+        <text class="a6bA" x="830" y="226" text-anchor="end">61</text>
+        <text class="a6bL" x="556" y="245">Ympyrätalo</text>
+        <text class="a6bA" x="830" y="245" text-anchor="end">51</text>
+        <text class="a6bL" x="556" y="264">Töölönlahdenkatu</text>
+        <text class="a6bA" x="830" y="264" text-anchor="end">46</text>
+        <text class="a6bS" x="556" y="293">Something looks wrong? Tell ...</text>
+        <text class="a6bN" x="30" y="336">Text shortened from the starter page. The trips are real. The early stop and the 06:15 are constructed.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - one page, two states, and both say which day you are looking at</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Two states in four lines of code<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The page reads the note that the job left, and chooses between the date line and the message.</p><pre style="white-space:pre-wrap"><code>if status["ok"]:
+    st.caption(f"For {day}. Average of the last three days. Updated {status['ran_at'].replace('T', ' at ')}.")
+else:
+    st.warning(f"Today's numbers are not ready. {' '.join(status['problems'])} This is the answer for {day}.")</code></pre><p>When the file stopped early, our run of the page showed this:</p><pre><code>Today's numbers are not ready. The file stops at 13:56, so
+the day is not complete. This is the answer for 2021-05-08.</code></pre><p>The words carry the meaning. The yellow background only helps the eye to find them.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>The same page in a spreadsheet<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>A shared sheet can be your page. It is an equal choice, and people already know how to open it.</p><ul><li>Make the first sheet "today". Put the answer at the top and the date beside it.</li><li>Keep the data on another sheet.</li><li>Put the result of your checks in one cell above the answer. When a check fails, that cell shows your message.</li><li>Protect the "today" sheet, so that nobody types over a number by accident.</li></ul><p>Open it once on a phone. If the answer is below the first screen, remove something above it.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Fast enough, and never secretly old<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Count the seconds from opening the page to reading the number. Jakob Nielsen, a usability researcher, described limits that are still used: after about one second, people notice the wait and their thought is interrupted. After about ten seconds, their attention goes elsewhere. Under one second is a good aim. At ten, repair it before launch.</p><p>If your page is slow, Streamlit offers a cache, which is a stored result that is used again. It is called <code>st.cache_data</code>. The danger is that the job saves a new answer and the page still shows the stored one. The setting <code>ttl</code> limits how long a result is kept, so set it when you use the cache. The starter has no cache, because it reads two small files.</p><p>One more gap to know: if the job never starts, no check runs and no message appears. Then the date line is the only sign that the answer is old. That is why the date stays close to the number.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>A rule from 1994 that still fits.</strong> Jakob Nielsen's list of ten rules for screens was reviewed again in January 2024. The first rule is still about status: "The design should always keep users informed about what is going on". We tried it on the starter page. With a good file it showed 101 bikes for Itämerentori and the date 9 May. With the file cut at 14:00, it showed 87, and a message that this was the answer for 8 May. A reader can tell the two mornings apart without asking anyone.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers testing with one person</span>
+      <h2>Watch one person, and stay quiet</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">You know what every number on your page means, so you cannot see what is unclear. Another person can show you in five minutes. Give them one task, then say nothing and write down what they do.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="On the left, a person uses the page while the analyst sits behind them with a notebook and stays quiet. On the right, two bars. By Nielsen&#x27;s estimate one person finds 31% of the problems and five people find 85%. The estimate is an average and is disputed.">
+        <defs>
+          <filter id="a6cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="13" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6cB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a6cH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a6cL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a6cN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a6cS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+          .a6cV { font: 800 18px Inter, sans-serif; fill: #143F5E; }
+        </style>
+        <g filter="url(#a6cSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M80 50 L250 50 Q260 50 260 60 L260 88 Q260 98 250 98 L108 98 L90 112 L92 98 L80 98 Q70 98 70 88 L70 60 Q70 50 80 50 Z" fill="#FFFFFF"/>
+          <g transform="translate(60 122) scale(1.3)"><circle cx="22" cy="14" r="12" fill="#CBE3F3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CBE3F3"/></g>
+          <path d="M128 148 L156 148 L172 164 L172 204 L128 204 Z" fill="#EFF7FC"/><path d="M156 148 L156 164 L172 164"/><path d="M140 178 L160 178" stroke="#4F6475" stroke-width="1.4"/><path d="M140 191 L146 191" stroke="#4F6475" stroke-width="1.4"/>
+          <g transform="translate(236 122) scale(1.3)"><circle cx="22" cy="14" r="12" fill="#CFC0F2"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CFC0F2"/></g>
+          <path d="M302 164 L336 164" marker-end="url(#a6cAr)"/>
+          <rect x="346" y="104" width="68" height="116" rx="11" fill="#FFFFFF"/><path d="M371.0 211 L389.0 211"/>
+          <rect x="356" y="126" width="46" height="9" rx="6" fill="#CBE3F3"/>
+          <rect x="356" y="142" width="39" height="9" rx="6" fill="#CFC0F2"/>
+          <rect x="356" y="158" width="31" height="9" rx="6" fill="#CBE3F3"/>
+          <rect x="356" y="174" width="26" height="9" rx="6" fill="#CBE3F3"/>
+          <rect x="356" y="190" width="23" height="9" rx="6" fill="#CBE3F3"/>
+          <path d="M466 40 L466 284" fill="none" stroke-dasharray="6 5"/>
+          <path d="M510 246 L840 246" fill="none"/>
+          <rect x="556" y="190.2" width="76" height="55.800000000000004" rx="6" fill="#CFC0F2"/>
+          <rect x="716" y="93.0" width="76" height="153.0" rx="6" fill="#CBE3F3"/>
+        </g>
+        <text class="a6cB" x="30" y="28">FIVE MINUTES, ONE TASK</text>
+        <text class="a6cL" x="82" y="70.5">How many bikes for Pasila</text>
+        <text class="a6cL" x="82" y="85.5">railway station?</text>
+        <text class="a6cL" x="102" y="232" text-anchor="middle">you</text>
+        <text class="a6cS" x="102" y="250" text-anchor="middle">quiet, writing</text>
+        <text class="a6cB" x="264" y="232" text-anchor="middle">your user</text>
+        <text class="a6cS" x="264" y="250" text-anchor="middle">reads and taps</text>
+        <text class="a6cL" x="380" y="238" text-anchor="middle">your page</text>
+        <text class="a6cH" x="496" y="28">PROBLEMS FOUND, ONE ESTIMATE</text>
+        <text class="a6cV" x="594" y="180" text-anchor="middle">31%</text>
+        <text class="a6cB" x="594" y="266" text-anchor="middle">one person</text>
+        <text class="a6cV" x="754" y="83" text-anchor="middle">85%</text>
+        <text class="a6cL" x="754" y="266" text-anchor="middle">five people</text>
+        <text class="a6cN" x="30" y="312">Nielsen's estimate from 2000. The 31% is an average, and researchers disagree on how well it fits other products.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - one person finds some of the problems, and you need somewhere to start</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>How to run the test<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <ol><li>Say: "I am testing the page, and I am not testing you."</li><li>Give a real task: "It is 7:00 and you are loading the van. How many bikes for Pasila railway station?"</li><li>Stay quiet. Count to ten before you help.</li><li>Write down what they look at, where they stop, and their exact words.</li><li>Then show the not-ready page and ask: "What would you do now?"</li></ol><p>Do not ask "Do you like it?" Most people are polite, and the answer gives you nothing to repair.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Fix one thing today<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>You will come back with several notes. First repair the problem that could lead to a wrong action. A misread number comes before a colour that somebody dislikes.</p><p>Make one change, and ask the same person to look again. If you change five things together, you will not know which one helped.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Is one person enough?<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>One person is enough to start and too few to finish. In 2000 Nielsen estimated that one person finds about 31% of the problems and that five people find about 85%. He advised many small tests, and more people when you have very different groups of users.</p><p>Others dispute the numbers. The 31% is an average over past studies, and your page may be harder or easier. Both sides leave you with the same next step: test with one person now, and with two more in session 7.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>A good number, read in two ways.</strong> At constructed Wrenfold, the crew lead found the number for Pasila railway station in three seconds: 85. Then they asked, "Do I bring 85, or do I bring enough to make 85?" The analyst had never thought of it. The number is how many bikes usually leave in a day, so bikes already at the station count. The analyst added one line under the title to say so. The starter page still lacks that line, and you can add it for practice.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>A page for five seconds</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Build your own page, in Python or in a spreadsheet. You need your saved answer from session 4 and your message from session 5. For a pattern, open <code>app.py</code> in the <a href="https://github.com/phoebefu6/learn-ship-first-data-product-with-phoebe/tree/main/starter">starter folder</a>.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A drawing of the work. A paper sketch becomes a page. A person uses the page for five minutes. One note from the test goes back along a curved arrow and changes the page.">
+        <defs>
+          <filter id="a6dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="14" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6dB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a6dL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a6dN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a6dS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a6dSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M52 76 L124 76 L140 92 L140 184 L52 184 Z" fill="#FFFFFF"/><path d="M124 76 L124 92 L140 92"/><path d="M64 106 L128 106" stroke="#4F6475" stroke-width="1.4"/><path d="M64 119 L114 119" stroke="#4F6475" stroke-width="1.4"/><path d="M64 132 L128 132" stroke="#4F6475" stroke-width="1.4"/><path d="M64 145 L114 145" stroke="#4F6475" stroke-width="1.4"/><path d="M64 158 L128 158" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M150 130 L218 130" marker-end="url(#a6dAr)"/>
+          <rect x="230" y="70" width="200" height="120" rx="8" fill="#F4F0FD"/><path d="M230 88 L430 88"/><circle cx="241" cy="79" r="2"/><circle cx="250" cy="79" r="2"/>
+          <rect x="248" y="100" width="130" height="10" rx="6" fill="#CFC0F2"/>
+          <rect x="248" y="116" width="110" height="10" rx="6" fill="#CFC0F2"/>
+          <rect x="248" y="132" width="88" height="10" rx="6" fill="#CFC0F2"/>
+          <rect x="248" y="148" width="74" height="10" rx="6" fill="#CFC0F2"/>
+          <rect x="248" y="164" width="66" height="10" rx="6" fill="#CFC0F2"/>
+          <path d="M440 130 L508 130" marker-end="url(#a6dAr)"/>
+          <g transform="translate(522 90) scale(1.3)"><circle cx="22" cy="14" r="12" fill="#CBE3F3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CBE3F3"/></g>
+          <path d="M592 130 L660 130" marker-end="url(#a6dAr)"/>
+          <path d="M674 96 L718 96 L734 112 L734 170 L674 170 Z" fill="#FFFFFF"/><path d="M718 96 L718 112 L734 112"/><path d="M686 126 L722 126" stroke="#4F6475" stroke-width="1.4"/><path d="M686 139 L708 139" stroke="#4F6475" stroke-width="1.4"/><path d="M686 152 L722 152" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M704 90 C700 26 350 18 332 64" fill="none" marker-end="url(#a6dAr)" stroke="#4E3A8C"/>
+        </g>
+        <text class="a6dL" x="96" y="212" text-anchor="middle">Sketch on paper</text>
+        <text class="a6dS" x="96" y="230" text-anchor="middle">4 min</text>
+        <text class="a6dB" x="330" y="212" text-anchor="middle">Build the page</text>
+        <text class="a6dS" x="330" y="230" text-anchor="middle">9 min</text>
+        <text class="a6dL" x="551" y="212" text-anchor="middle">One person tries it</text>
+        <text class="a6dS" x="551" y="230" text-anchor="middle">5 min</text>
+        <text class="a6dL" x="704" y="212" text-anchor="middle">Fix one thing</text>
+        <text class="a6dS" x="704" y="230" text-anchor="middle">4 min</text>
+        <text class="a6dB" x="746" y="60">one note</text>
+        <text class="a6dS" x="746" y="77">goes back</text>
+        <text class="a6dN" x="30" y="270">Work in pairs and swap: each of you is the other's test person.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - one note from the test goes back into the page</figcaption>
+    </figure>
+
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Sketch it on paper.</strong> Four minutes. Draw the page as large as a phone. Write the real numbers on it. Then draw the not-ready page beside it. Cross out everything the person would not act on.</p>
+        <div class="prompt-box good"><span class="label">★ The Wrenfold sketch, in words</span>Title:     Bikes needed today, by station
+Under it:  For 2021-05-09. Average of the last three days.
+           Updated at 06:15.
+Answer:    101, 85, 69, 58, 51 with station names, largest first
+Bottom:    Something looks wrong? Tell [name, phone].
+Not ready: the message from session 5, in place of the date line</div>
+      </div>
+      <div class="step">
+        <p><strong>Build it.</strong> Nine minutes. In Python, copy <code>app.py</code>, change the title and the column names, and start it. The page runs on your own computer for now. Sharing it comes in session 7. In a spreadsheet, make the "today" sheet. Look at both states before you go on.</p>
+        <div class="prompt-box good"><span class="label">★ Both states, with the starter</span>python refresh.py --today 2021-05-08
+python refresh.py --today 2021-05-09
+streamlit run app.py          look at the normal page
+
+python refresh.py --today 2021-05-08
+python refresh.py --today 2021-05-09 --fault half
+                              reload, and read the message</div>
+      </div>
+      <div class="step">
+        <p><strong>Watch one person.</strong> Five minutes. Use a partner who has not seen your page. Read the task aloud, then stay quiet. Show both states.</p>
+        <div class="prompt-box good"><span class="label">★ Notes from the Wrenfold test</span>Task:      How many bikes for Pasila railway station?
+Saw:       found 85 in three seconds
+Stopped:   "Do I bring 85, or enough to make 85?"
+Not ready: "So this is from 8 May. I would add a few."
+Never looked at: the line at the bottom</div>
+      </div>
+      <div class="step">
+        <p><strong>Fix one thing.</strong> Four minutes. Choose the note that could lead to a wrong action. Change the page, and show it to the same person again.</p>
+        <div class="prompt-box good"><span class="label">★ The one change</span>Before:  Bikes needed today, by station
+After:   Bikes needed today, by station
+         How many bikes usually leave in a day.
+         Count the bikes already there.</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A page that makes people search</span>Operations Overview v3
+[date from] [date to] [region] [apply]
+Trips by hour | Trips by month | Map | Export
+Last refresh: unknown</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 7</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Open your page on a phone, outdoors if you can. Can you read the answer without moving the page?</li>
+      <li>Count the seconds from opening the page to reading the number. If it is more than one, find out what it waits for.</li>
+      <li>Run a bad morning on purpose and show the page to your real user. Ask what they would do.</li>
+      <li>Replace "tell the person who looks after this page" with a real name and a way to reach them. Session 7 needs it.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and session 6 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">1 · You have ten minutes with your user. Which test teaches you most about the page?</p>
+      <button class="qopt" type="button">A · Show each part and explain what it means</button>
+      <button class="qopt" type="button">B · Ask them to give the design a score from 1 to 10</button>
+      <button class="qopt" type="button">C · Ask which other charts they would like to see</button>
+      <button class="qopt" type="button">D · Give them one real task, stay quiet and take notes</button>
+      <p class="qwhy">When you explain, you hide the problems. When you ask for opinions, people are polite. A task shows you where they stop, and that is what you can repair.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">2 · A check failed, and the page shows yesterday's answer. Where should the reader learn this?</p>
+      <button class="qopt" type="button">A · At the top, in words, before the numbers</button>
+      <button class="qopt" type="button">B · In a small note at the bottom of the page</button>
+      <button class="qopt" type="button">C · In an email that you send later in the day</button>
+      <button class="qopt" type="button">D · By a red background with no extra text</button>
+      <p class="qwhy">The reader may act within five seconds. The message has to come before the number and say which day it is for. Colour alone does not say what is wrong or which day they are looking at.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">3 · A colleague says the page looks empty and suggests three more charts. What is the best first question?</p>
+      <button class="qopt" type="button">A · Which colours would suit the charts?</button>
+      <button class="qopt" type="button">B · Can the page still open in one second?</button>
+      <button class="qopt" type="button">C · What would the crew lead do differently after seeing them?</button>
+      <button class="qopt" type="button">D · Could the charts go on a second tab?</button>
+      <p class="qwhy">An item earns its place when it changes an action. If nothing changes, write it on the "not now" list. Speed and layout only matter for items that stay.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Both states of the page</span><span class="note">Run by us in a copy of the starter product, December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">The numbers for 8 and 9 May, and the busiest hour</span><span class="note">Computed from HSL Helsinki trips, May 2021, CC BY 4.0: a 50% sample of the five busiest stations</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Keeping users informed</span><span class="note">Nielsen's ten heuristics, 1994, reviewed January 2024, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">One second and ten seconds</span><span class="note">Nielsen, response times, 1993, updated 2014, read at source, in our own words</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">One person and five people</span><span class="note">Nielsen Norman Group, March 2000, read at source. The estimate is disputed</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">The cache and its time limit</span><span class="note">Streamlit documentation on caching, read at source</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Wrenfold, its crew lead and its test</span><span class="note">Constructed for teaching</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Session 6 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Five seconds</b><span>The answer first, in the largest type.</span></div>
+      <div class="cheat-item"><b>Keep or move</b><span>If it changes no action, it goes to the "not now" list.</span></div>
+      <div class="cheat-item"><b>Date beside the number</b><span>The day, the method, the update time, who to tell.</span></div>
+      <div class="cheat-item"><b>Two states</b><span>Design the not-ready page as carefully as the normal one.</span></div>
+      <div class="cheat-item"><b>Stay quiet</b><span>One task, five minutes, their exact words.</span></div>
+      <div class="cheat-item"><b>Fix one thing</b><span>Start with what could lead to a wrong action.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>One person has used your page, and you made it better. Session 7 gives it to three people, with a short note and a name to call.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Session 6 of 8 · learn-ship-first-data-product-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="a5-catch-the-bad-morning.html">← Prev: Catch the bad morning</a> &nbsp;·&nbsp; <a href="a7-launch-to-three-people.html">Next: Launch to three people →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

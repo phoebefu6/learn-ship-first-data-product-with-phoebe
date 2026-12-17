@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 5 of 8. Choose a few checks for late, missing and doubled data, replay thirty mornings, and write the honest message people see when today&#x27;s numbers are not ready.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Catch the bad morning - learn ship first data product with phoebe">
+<meta property="og:description" content="Session 5 of 8. Choose a few checks for late, missing and doubled data, replay thirty mornings, and write the honest message people see when today&#x27;s numbers are not ready.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/courses/a5-catch-the-bad-morning.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Catch the bad morning - learn ship first data product with phoebe">
+<meta name="twitter:description" content="Session 5 of 8. Choose a few checks for late, missing and doubled data, replay thirty mornings, and write the honest message people see when today&#x27;s numbers are not ready.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Session 5 · Catch the bad morning - learn ship first data product with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-ship-first-data-product-with-phoebe</a> / Session 5 of 8</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Ship Your First Data Product · Session 5 of 8</div>
+    <h1>Catch the <span class="accent">bad morning</span></h1>
+    <p class="sub">Your job runs while you sleep. One morning the file will be late, or half of it will be missing, and the job will still finish. The page will look normal and the number will be wrong. A few simple checks catch most of these mornings. The rest of the skill is deciding what people see when a check fails.</p>
+    <div class="chip-row">
+      <span class="chip level">🟡 Intermediate</span>
+      <span class="chip audience">Anyone whose job now runs on its own</span>
+      <span class="chip audience">No testing experience needed</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Wrong, late and honest</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: thirty mornings</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">In session 4 your job ran twice without you. Today you prepare it for the mornings when the data is bad. The example is <strong>Wrenfold, a constructed bike-share company</strong>. The trips are real, from Helsinki in May 2021. The faults are constructed and come more often than in a normal month, so that you can practise.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> Five checks on yesterday's data, each with one plain sentence when it fails, and one message that tells people what they are looking at when today's numbers are not ready.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers how a file goes wrong</span>
+      <h2>The job finished. The number is wrong.</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A job that stops with an error is easy: you see it. The harder case is a file that loads without complaint and holds the wrong rows.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 362" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Station 030 on five mornings, what the page showed against what the full file gives. 6 May, every row twice: 91 against 74. 8 May, file stopped at 14:00: 65 against 87. 13 May, four of ten trips lost: 124 against 146. 21 May, every row twice: 132 against 97. 9 May, a good file: 101 and 101.">
+        <defs>
+          <filter id="a5aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a5aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a5aA { font: 700 11px Inter, sans-serif; fill: #143F5E; }
+          .a5aB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a5aH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a5aL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a5aN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a5aR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a5aS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a5aSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="560" y="16" width="16" height="14" rx="6" fill="#FEF2F2"/>
+          <rect x="716" y="16" width="16" height="14" rx="6" fill="#CBE3F3"/>
+          <rect x="230" y="50" width="345.8" height="17" rx="6" fill="#FEF2F2"/>
+          <rect x="230" y="70" width="281.2" height="17" rx="6" fill="#CBE3F3"/>
+          <rect x="230" y="106" width="247.0" height="17" rx="6" fill="#FEF2F2"/>
+          <rect x="230" y="126" width="330.59999999999997" height="17" rx="6" fill="#CBE3F3"/>
+          <rect x="230" y="162" width="471.2" height="17" rx="6" fill="#FEF2F2"/>
+          <rect x="230" y="182" width="554.8" height="17" rx="6" fill="#CBE3F3"/>
+          <rect x="230" y="218" width="501.59999999999997" height="17" rx="6" fill="#FEF2F2"/>
+          <rect x="230" y="238" width="368.59999999999997" height="17" rx="6" fill="#CBE3F3"/>
+          <rect x="230" y="274" width="383.79999999999995" height="17" rx="6" fill="#CFC0F2"/>
+          <rect x="230" y="294" width="383.79999999999995" height="17" rx="6" fill="#CBE3F3"/>
+        </g>
+        <text class="a5aH" x="30" y="28">BIKES FOR STATION 030</text>
+        <text class="a5aS" x="584" y="28">what the page showed</text>
+        <text class="a5aS" x="740" y="28">the full file</text>
+        <text class="a5aL" x="30" y="66">6 May</text>
+        <text class="a5aS" x="30" y="83">every row came twice</text>
+        <text class="a5aR" x="583.8" y="63">91</text>
+        <text class="a5aA" x="519.2" y="83">74</text>
+        <text class="a5aL" x="30" y="122">8 May</text>
+        <text class="a5aS" x="30" y="139">the file stopped at 14:00</text>
+        <text class="a5aR" x="485.0" y="119">65</text>
+        <text class="a5aA" x="568.5999999999999" y="139">87</text>
+        <text class="a5aL" x="30" y="178">13 May</text>
+        <text class="a5aS" x="30" y="195">four of ten trips were lost</text>
+        <text class="a5aR" x="709.2" y="175">124</text>
+        <text class="a5aA" x="792.8" y="195">146</text>
+        <text class="a5aL" x="30" y="234">21 May</text>
+        <text class="a5aS" x="30" y="251">every row came twice</text>
+        <text class="a5aR" x="739.5999999999999" y="231">132</text>
+        <text class="a5aA" x="606.5999999999999" y="251">97</text>
+        <text class="a5aL" x="30" y="290">9 May</text>
+        <text class="a5aS" x="30" y="307">a good file</text>
+        <text class="a5aB" x="621.8" y="287">101</text>
+        <text class="a5aA" x="621.8" y="307">101</text>
+        <text class="a5aN" x="30" y="348">Real trips, constructed faults. On all five mornings the job would have reported success.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - four files loaded without an error, and four numbers were wrong</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>Four exact checks, and one before them<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Each check asks a question with a yes or no answer. None of them needs statistics.</p><table class="clean">
+          <thead><tr><th>Check</th><th>It asks</th><th>It catches</th></tr></thead>
+          <tbody>
+            <tr><td>Arrived</td><td>Is there a file with rows?</td><td>A late file</td></tr>
+            <tr><td>Dated</td><td>Is the newest trip from yesterday?</td><td>An old file sent again</td></tr>
+            <tr><td>Repeats</td><td>Does any trip appear twice?</td><td>Doubled rows</td></tr>
+            <tr><td>Stations</td><td>Does every station have a trip?</td><td>A missing station, or ids that lost a zero</td></tr>
+            <tr><td>Evening</td><td>Are there trips after 20:00?</td><td>A file that stopped early</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Each failure says one plain sentence<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>This is one of the five checks from the starter product. It returns nothing when the file is fine, and a sentence when it is not.</p><pre><code>def evening(trips, day):
+    if not (trips["left_at"].dt.hour >= 20).any():
+        return f"The file stops at {trips['left_at'].max():%H:%M}, so the day is not complete."</code></pre><p>The sentence goes to the page, so write it for the person who reads the page. In a spreadsheet, put the same question in a cell at the top: the newest time in the column, with a red cell when it is before 20:00.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Numbers that should be text<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The station called 030 is a name made of digits. When a tool reads it as a number it becomes 30, and then it matches nothing in your station list. The trips are all there and three of five stations show zero. Read ids as text from the first line. Phone numbers, post codes and product codes have the same problem.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>A published file with every row twice.</strong> We counted the public Helsinki trip file for May 2021. It has 814,676 lines and 407,338 different rows: every row appears exactly two times. Nothing in the file says so. Anyone who loaded it and counted trips would report double, and the charts would look perfectly normal. The check for repeats takes one line of code.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers warnings that are not needed</span>
+      <h2>A warning costs trust too</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">It is tempting to add every check you can think of. But a check that warns on good mornings teaches people to ignore it, including on the morning when it is right.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 346" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Daily trips at the five stations for May 2021. The line moves between 201 and 669. On 26 May it drops to 159 after 571 the day before. That day is real. A check that asks whether the total looks usual would warn about it.">
+        <defs>
+          <filter id="a5bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a5bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a5bH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a5bN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a5bR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a5bS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a5bSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <g transform="translate(680 22) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#FEF2F2"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <path d="M60 286 L850 286" fill="none"/>
+          <rect x="66.0" y="177.2" width="17" height="108.80000000000001" rx="6" fill="#CBE3F3"/>
+          <rect x="91.2" y="167.0" width="17" height="119.00000000000001" rx="6" fill="#CBE3F3"/>
+          <rect x="116.4" y="159.51999999999998" width="17" height="126.48" rx="6" fill="#CBE3F3"/>
+          <rect x="141.6" y="197.6" width="17" height="88.4" rx="6" fill="#CBE3F3"/>
+          <rect x="166.8" y="217.66" width="17" height="68.34" rx="6" fill="#CBE3F3"/>
+          <rect x="192.0" y="153.73999999999998" width="17" height="132.26000000000002" rx="6" fill="#CBE3F3"/>
+          <rect x="217.2" y="165.64" width="17" height="120.36000000000001" rx="6" fill="#CBE3F3"/>
+          <rect x="242.4" y="168.7" width="17" height="117.30000000000001" rx="6" fill="#CBE3F3"/>
+          <rect x="267.6" y="171.42" width="17" height="114.58000000000001" rx="6" fill="#CBE3F3"/>
+          <rect x="292.79999999999995" y="140.48" width="17" height="145.52" rx="6" fill="#CBE3F3"/>
+          <rect x="318.0" y="75.53999999999999" width="17" height="210.46" rx="6" fill="#CBE3F3"/>
+          <rect x="343.2" y="58.53999999999999" width="17" height="227.46" rx="6" fill="#CBE3F3"/>
+          <rect x="368.4" y="87.77999999999997" width="17" height="198.22000000000003" rx="6" fill="#CBE3F3"/>
+          <rect x="393.59999999999997" y="106.47999999999999" width="17" height="179.52" rx="6" fill="#CBE3F3"/>
+          <rect x="418.8" y="142.85999999999999" width="17" height="143.14000000000001" rx="6" fill="#CBE3F3"/>
+          <rect x="444.0" y="114.29999999999998" width="17" height="171.70000000000002" rx="6" fill="#CBE3F3"/>
+          <rect x="469.2" y="179.24" width="17" height="106.76" rx="6" fill="#CBE3F3"/>
+          <rect x="494.4" y="135.38" width="17" height="150.62" rx="6" fill="#CBE3F3"/>
+          <rect x="519.5999999999999" y="152.38" width="17" height="133.62" rx="6" fill="#CBE3F3"/>
+          <rect x="544.8" y="144.56" width="17" height="141.44" rx="6" fill="#CBE3F3"/>
+          <rect x="570.0" y="144.89999999999998" width="17" height="141.10000000000002" rx="6" fill="#CBE3F3"/>
+          <rect x="595.1999999999999" y="104.78" width="17" height="181.22" rx="6" fill="#CBE3F3"/>
+          <rect x="620.4" y="149.32" width="17" height="136.68" rx="6" fill="#CBE3F3"/>
+          <rect x="645.6" y="90.83999999999997" width="17" height="195.16000000000003" rx="6" fill="#CBE3F3"/>
+          <rect x="670.8" y="91.85999999999999" width="17" height="194.14000000000001" rx="6" fill="#CBE3F3"/>
+          <rect x="696.0" y="231.94" width="17" height="54.06" rx="6" fill="#FEF2F2"/>
+          <rect x="721.1999999999999" y="122.45999999999998" width="17" height="163.54000000000002" rx="6" fill="#CBE3F3"/>
+          <rect x="746.4" y="97.29999999999998" width="17" height="188.70000000000002" rx="6" fill="#CBE3F3"/>
+          <rect x="771.6" y="107.83999999999997" width="17" height="178.16000000000003" rx="6" fill="#CBE3F3"/>
+          <rect x="796.8" y="107.5" width="17" height="178.5" rx="6" fill="#CBE3F3"/>
+          <rect x="822.0" y="122.79999999999998" width="17" height="163.20000000000002" rx="6" fill="#CBE3F3"/>
+          <path d="M704 82 L704 206" marker-end="url(#a5bAr)" stroke="#991B1B"/>
+        </g>
+        <text class="a5bH" x="30" y="28">TRIPS A DAY, FIVE STATIONS</text>
+        <text class="a5bR" x="704.5" y="222" text-anchor="middle">159</text>
+        <text class="a5bS" x="74" y="304" text-anchor="middle">1 May</text>
+        <text class="a5bR" x="704" y="304" text-anchor="middle">26</text>
+        <text class="a5bS" x="830" y="304" text-anchor="middle">31</text>
+        <text class="a5bN" x="30" y="332">Real trips, a 50% sample. We do not know why 26 May was so quiet. The file was complete.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - 26 May was real, and a nervous check would have called it an error</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Exact questions and nervous questions<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>"Is any trip in here twice?" has one answer. "Does the total look usual?" depends on what you call usual. Real days move a lot: from 669 trips to 583 in one day, and from 571 to 159 in another.</p><p>Start with exact questions. Add a nervous one only when you can name a fault that the exact ones miss, and count how often it would have warned you for nothing.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Can somebody act on it?<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Google's book on running large systems gives a rule for alerts that wake a person: "Every page should be actionable." (A page there is an alert message.) Use the same test for yours. If you would read the warning and do nothing, remove it.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Where to go deeper<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Unit tests, and finding the cheapest set of checks for a whole pipeline, are in <a href="https://phoebefu6.github.io/learn-testing-data-ml-code-with-phoebe/">Testing Data and ML Code</a>, which uses these same trips. Targets and who is called at night are in <a href="https://phoebefu6.github.io/learn-data-reliability-with-phoebe/">Data Reliability</a>. For three users, five checks are enough.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Everything switched on.</strong> We ran eight checks over 30 real mornings with faults added. With all eight on, one wrong morning still passed. And on 12 mornings there was a warning although the number was close enough to use. With only the four exact checks, two wrong mornings passed and two warnings were not needed. Twice as many checks, one more bad morning caught, ten more warnings for nothing.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers what people see</span>
+      <h2>Keep the last good answer, and say so</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">When a check fails you have three choices: show the new number anyway, show nothing, or show the last good answer with its date. For a small product the third is usually kindest.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 322" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three versions of the page on a bad morning. One shows 79 with no warning, when the full file gives 101, and the crew lead loads too few bikes. One is empty, and the crew lead goes back to the spreadsheet. One shows 87 with the note: not ready, this is for 8 May. The crew lead can decide.">
+        <defs>
+          <filter id="a5cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="12" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a5cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a5cA { font: 700 11px Inter, sans-serif; fill: #143F5E; }
+          .a5cB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a5cL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a5cN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a5cR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a5cS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+          .a5cV { font: 800 18px Inter, sans-serif; fill: #143F5E; }
+        </style>
+        <g filter="url(#a5cSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="52" y="42" width="180" height="112" rx="8" fill="#FEF2F2"/><path d="M52 60 L232 60"/><circle cx="63" cy="51" r="2"/><circle cx="72" cy="51" r="2"/>
+          <g transform="translate(120 172) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#FFFFFF"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FFFFFF"/></g>
+          <rect x="350" y="42" width="180" height="112" rx="8" fill="#FFFFFF"/><path d="M350 60 L530 60"/><circle cx="361" cy="51" r="2"/><circle cx="370" cy="51" r="2"/>
+          <g transform="translate(418 172) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#FFFFFF"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FFFFFF"/></g>
+          <rect x="648" y="42" width="180" height="112" rx="8" fill="#F4F0FD"/><path d="M648 60 L828 60"/><circle cx="659" cy="51" r="2"/><circle cx="668" cy="51" r="2"/>
+          <rect x="660" y="68" width="156" height="28" rx="6" fill="#CFC0F2"/>
+          <g transform="translate(716 172) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CFC0F2"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CFC0F2"/></g>
+        </g>
+        <text class="a5cR" x="142" y="28" text-anchor="middle">SHOW IT ANYWAY</text>
+        <text class="a5cV" x="142" y="112" text-anchor="middle">79</text>
+        <text class="a5cS" x="142" y="134" text-anchor="middle">bikes today</text>
+        <text class="a5cL" x="142" y="258" text-anchor="middle">loads too few</text>
+        <text class="a5cS" x="142" y="276" text-anchor="middle">and never knows why</text>
+        <text class="a5cA" x="440" y="28" text-anchor="middle">SHOW NOTHING</text>
+        <text class="a5cS" x="440" y="112" text-anchor="middle">Error</text>
+        <text class="a5cL" x="440" y="258" text-anchor="middle">opens the old sheet</text>
+        <text class="a5cS" x="440" y="276" text-anchor="middle">and may stay there</text>
+        <text class="a5cB" x="738" y="28" text-anchor="middle">LAST GOOD ANSWER</text>
+        <text class="a5cL" x="738.0" y="85.5" text-anchor="middle">Not ready: for 8 May</text>
+        <text class="a5cV" x="738" y="120" text-anchor="middle">87</text>
+        <text class="a5cS" x="738" y="140" text-anchor="middle">bikes</text>
+        <text class="a5cB" x="738" y="258" text-anchor="middle">decides for themselves</text>
+        <text class="a5cS" x="738" y="276" text-anchor="middle">with the date in view</text>
+        <text class="a5cN" x="30" y="308">Station 030 on 9 May, with a file that stopped at 14:00. The full file would have said 101.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - three pages on the same bad morning, and one lets the person decide</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>The honest message has three parts<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Say that today is not ready, why, and what they are looking at now. This is what the starter page shows when the file stops early:</p><pre><code>Today's numbers are not ready. The file stops at 13:56, so
+the day is not complete. This is the answer for 2021-05-08.</code></pre><p>It has no apology and no technical words. The reader knows what to trust within five seconds.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>How old is too old?<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Yesterday's answer is often good enough. Last week's is not. Decide the limit with your user: "After how many days would you rather see nothing?" The data tool dbt has the same idea built in, with one age for a warning and a higher one for an error.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>What if a wrong number is dangerous?<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>For doses, payments or safety, an old answer can do harm. Then the right choice is to show nothing and tell a person at once. Ask what the worst result of an old number would be before you choose.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The morning it was late.</strong> At constructed Wrenfold, the trip file was late on the fourth day. The page said so and showed the day before. The crew lead loaded the van from the older numbers, then sent a message: "Thanks for telling us." The old spreadsheet had been wrong many times and had never once said so.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Thirty mornings</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Switch checks on and off and see what each would have done on 30 mornings. Then write your own five.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 262" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How the exercise counts. Yesterday&#x27;s file goes through your checks. If a check fails there is a warning. Each morning lands in one of four places: right number, wrong and silent, wrong with a warning, or a warning that was not needed.">
+        <defs>
+          <filter id="a5dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="13" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a5dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a5dB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a5dH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a5dI { font: 400 11px Inter, sans-serif; fill: #152735; }
+          .a5dL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a5dN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a5dR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a5dS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a5dSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 76 L90 76 L106 92 L106 160 L40 160 Z" fill="#FFFFFF"/><path d="M90 76 L90 92 L106 92"/><path d="M52 106 L94 106" stroke="#4F6475" stroke-width="1.4"/><path d="M52 119 L80 119" stroke="#4F6475" stroke-width="1.4"/><path d="M52 132 L94 132" stroke="#4F6475" stroke-width="1.4"/><path d="M52 145 L80 145" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M112 118 L168 118" marker-end="url(#a5dAr)"/>
+          <g transform="translate(180 84) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#CFC0F2"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <g transform="translate(240 84) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#CFC0F2"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <g transform="translate(300 84) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#FFFFFF"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M382 118 L438 118" marker-end="url(#a5dAr)"/>
+          <rect x="450" y="36" width="190" height="74" rx="10" fill="#EFF7FC"/>
+          <rect x="656" y="36" width="194" height="74" rx="10" fill="#FEF2F2" stroke="#991B1B"/>
+          <rect x="450" y="126" width="190" height="74" rx="10" fill="#CFC0F2"/>
+          <rect x="656" y="126" width="194" height="74" rx="10" fill="#FFFFFF" stroke-dasharray="6 5"/>
+        </g>
+        <text class="a5dL" x="73" y="182" text-anchor="middle">yesterday's file</text>
+        <text class="a5dB" x="275" y="182" text-anchor="middle">your checks</text>
+        <text class="a5dH" x="462" y="69.0">Right number</text>
+        <text class="a5dS" x="462" y="85.0">no warning, as it should be</text>
+        <text class="a5dR" x="668" y="69.0">Wrong and silent</text>
+        <text class="a5dS" x="668" y="85.0">the one that hurts</text>
+        <text class="a5dH" x="462" y="159.0">Wrong, with a warning</text>
+        <text class="a5dI" x="462" y="175.0">the check did its job</text>
+        <text class="a5dH" x="668" y="159.0">Warning not needed</text>
+        <text class="a5dS" x="668" y="175.0">the number was close</text>
+        <text class="a5dN" x="30" y="240">Wrong means that any station is more than 10% away from what the full file gives.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - every morning ends in one of four places</figcaption>
+    </figure>
+
+    <div id="fdp-bench"></div>
+    <noscript><p>The exercise needs JavaScript. The story in Part 2 gives its main results.</p></noscript>
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Start with nothing, then everything.</strong> Three minutes. Look at "No checks", then "Everything on". Click two mornings with a question mark. What was the warning about?</p>
+      </div>
+      <div class="step">
+        <p><strong>Find a better set.</strong> Seven minutes. Begin with "Four exact checks". Remove one, add one, and change what "usual" allows. Write down your best two sets.</p>
+        <div class="prompt-box good"><span class="label">★ What a full search found, after you have tried</span>All 768 possible designs were tried. None is perfect.
+The best trade-offs, wrong and silent against not needed:
+  3 and 0     2 and 1     1 and 5     0 and 15
+Which one would your users choose? Ask them.</div>
+      </div>
+      <div class="step">
+        <p><strong>Doubt the score once.</strong> Three minutes. From the four exact checks, switch off "It's yesterday's file" and switch on "A file arrived". The score improves. Click 15 May and find out why. Would you keep it off?</p>
+        <div class="prompt-box good"><span class="label">★ Why we would keep the check</span>On 15 May the day before was sent again. By luck the old
+file gave a number close to the right one, so the warning
+counts as "not needed". Next time, luck may not help.</div>
+      </div>
+      <div class="step">
+        <p><strong>Write your own five checks.</strong> Nine minutes. One row for each, with the sentence your users would read. Then write the message for a bad morning.</p>
+        <div class="prompt-box good"><span class="label">★ One finished row, and the message</span>Check:    Is the newest trip from yesterday?
+If not:   "The newest trip in the file is from 7 May,
+           and we expected 8 May."
+Message:  Today's numbers are not ready. [the sentence]
+          This is the answer for [date].</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A message that helps nobody</span>ERROR: DataValidationException in step 3.
+Please contact your administrator.</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 6</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Add your five checks to the job, or to the top of your spreadsheet.</li>
+      <li>Break your own data on purpose: delete a day, double a day, cut a day in half. Does each check speak?</li>
+      <li>Run the checks over the ten past days from session 1. Count the warnings you did not need.</li>
+      <li>Ask your user: "On a bad day, would you rather see yesterday's answer or nothing?" Write down what they say.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and session 5 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="1">
+      <p class="qtext">1 · Your job ran without an error, and the total is exactly double yesterday's. What is the most useful first check?</p>
+      <button class="qopt" type="button">A · Is the server healthy?</button>
+      <button class="qopt" type="button">B · Does any row appear more than once?</button>
+      <button class="qopt" type="button">C · Was yesterday a holiday?</button>
+      <button class="qopt" type="button">D · Is the chart drawn correctly?</button>
+      <p class="qwhy">Doubled rows are common and simple to test. The public Helsinki file for May 2021 has every row twice. A check for repeats gives a clear yes or no.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">2 · With every check on, people got 12 warnings they did not need in 30 mornings. What is the likely result?</p>
+      <button class="qopt" type="button">A · They will trust the page more</button>
+      <button class="qopt" type="button">B · They will ask for even more checks</button>
+      <button class="qopt" type="button">C · Nothing, warnings are free</button>
+      <button class="qopt" type="button">D · They will stop reading warnings, including the correct ones</button>
+      <p class="qwhy">Attention runs out. A smaller set of exact checks caught nearly as many bad mornings with two such warnings.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">3 · The file is late and the crew loads the van in 20 minutes. What should the page show?</p>
+      <button class="qopt" type="button">A · The last good answer, its date, and why today is missing</button>
+      <button class="qopt" type="button">B · Today's number, worked out from whatever has arrived</button>
+      <button class="qopt" type="button">C · A blank page, to be safe</button>
+      <button class="qopt" type="button">D · A technical error message with the step that failed</button>
+      <p class="qwhy">The crew can act on a slightly old answer when they know it is old. A number from half a file looks fresh and is wrong.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Every result in the exercise</span><span class="note">Computed in the page. A separate Python version matches on all 768 designs</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Trips, daily totals and the doubled file</span><span class="note">HSL Helsinki city bike trips, May 2021, CC BY 4.0, counted by us. The exercise uses a 50% sample of the five busiest stations</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Alerts a person can act on</span><span class="note">Google SRE book, chapter 6, 2017, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">One age for a warning, a higher one for an error</span><span class="note">dbt documentation on freshness, updated December 2026, read at source</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Wrenfold and the eleven faults</span><span class="note">Constructed for teaching</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Session 5 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Finished is not correct</b><span>A job can succeed with half a file.</span></div>
+      <div class="cheat-item"><b>Five exact checks</b><span>Arrived, dated, repeats, stations, evening.</span></div>
+      <div class="cheat-item"><b>Warnings cost trust</b><span>All eight checks on: 12 warnings for nothing in 30 days.</span></div>
+      <div class="cheat-item"><b>Ids are text</b><span>030 read as a number becomes 30 and matches nothing.</span></div>
+      <div class="cheat-item"><b>Last good answer</b><span>Show it with its date and the reason.</span></div>
+      <div class="cheat-item"><b>Break it yourself</b><span>Delete, double and cut a day before the real world does.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>Your product now knows when to stay quiet. Session 6 gives it a face: one screen, with the answer first.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Session 5 of 8 · learn-ship-first-data-product-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="a4-make-it-run-without-you.html">← Prev: Make it run without you</a> &nbsp;·&nbsp; <a href="a6-one-screen-one-answer.html">Next: One screen, one answer →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/mornings-data.js?v=1"></script>
+<script src="../assets/mornings-live.js?v=1"></script>
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

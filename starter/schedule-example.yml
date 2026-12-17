@@ -1,0 +1,31 @@
+# Example only. To use it in your own repository, copy it to .github/workflows/refresh.yml
+name: refresh
+on:
+  schedule:
+    - cron: "17 3 * * *"   # 03:17 UTC every day. Work out your own local time.
+  workflow_dispatch:        # adds a button to run it by hand
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: refresh
+        id: refresh
+        run: python refresh.py
+        continue-on-error: true
+      - name: keep the answer and the status
+        run: |
+          git config user.name "refresh job"
+          git config user.email "refresh@example.com"
+          git add out
+          git diff --cached --quiet || git commit -m "Daily refresh"
+          git push
+      - name: show a red mark when a check failed
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1

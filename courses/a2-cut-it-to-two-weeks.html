@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 2 of 8. Set ten working days first, then choose the smallest version that reaches one user from end to end, and write down what is not for now.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Cut it to two weeks - learn ship first data product with phoebe">
+<meta property="og:description" content="Session 2 of 8. Set ten working days first, then choose the smallest version that reaches one user from end to end, and write down what is not for now.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/courses/a2-cut-it-to-two-weeks.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cut it to two weeks - learn ship first data product with phoebe">
+<meta name="twitter:description" content="Session 2 of 8. Set ten working days first, then choose the smallest version that reaches one user from end to end, and write down what is not for now.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Session 2 · Cut it to two weeks - learn ship first data product with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-ship-first-data-product-with-phoebe</a> / Session 2 of 8</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Ship Your First Data Product · Session 2 of 8</div>
+    <h1>Cut it to <span class="accent">two weeks</span></h1>
+    <p class="sub">You have a question that somebody asks every day. Now it will start to grow. A map would be nice. So would the weather, and every station in the city. Each idea is reasonable, and together they take half a year. In this session you fix the time first, and then you choose what fits inside it.</p>
+    <div class="chip-row">
+      <span class="chip level">🟢 Foundational</span>
+      <span class="chip audience">Analysts and data scientists</span>
+      <span class="chip audience">Anyone whose first project keeps growing</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Time first, one thin line, not now</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: write your two-week plan</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">In session 1 you wrote one sentence: who asks, what they decide, how often, and what they do today. Now you decide how much of it to build. The example is <strong>Wrenfold, a constructed bike-share company</strong>, so its plan and its people are constructed too. The trips are real: Helsinki, May 2021. Our question is "How many bikes does each of our five busiest stations need today?"</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A one-page plan with ten working days on it, waiting time included, and a "not now" list where every idea has a reason and a way back.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers the time budget</span>
+      <h2>Set the time first, then see what fits</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Most plans start with a list of features and end with a date. Turn it around. Start with ten working days, and let the list become shorter until it fits.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ten working days drawn to scale. Day 1: ask and sketch. Days 2 and 3: waiting for data access, drawn as a closed door. Days 4 and 5: clean table. Days 6 and 7: job and checks. Day 8: the page. Day 9: waiting for the crew lead to be free. Day 10: launch. Added up: five days of building, three of waiting, two of asking and launching.">
+        <defs>
+          <filter id="a2aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a2aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a2aA { font: 700 11px Inter, sans-serif; fill: #143F5E; }
+          .a2aB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a2aH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a2aL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a2aN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a2aSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="50" y="62" width="74" height="96" rx="6" fill="#EFF7FC"/>
+          <rect x="128" y="62" width="152" height="96" rx="6" fill="#CFC0F2"/>
+          <rect x="284" y="62" width="152" height="96" rx="6" fill="#EFF7FC"/>
+          <rect x="440" y="62" width="152" height="96" rx="6" fill="#EFF7FC"/>
+          <rect x="596" y="62" width="74" height="96" rx="6" fill="#EFF7FC"/>
+          <rect x="674" y="62" width="74" height="96" rx="6" fill="#CFC0F2"/>
+          <rect x="752" y="62" width="74" height="96" rx="6" fill="#EFF7FC"/>
+          <path d="M63 80 L95 80 L111 96 L111 140 L63 140 Z" fill="#FFFFFF"/><path d="M95 80 L95 96 L111 96"/><path d="M75 110 L99 110" stroke="#4F6475" stroke-width="1.4"/><path d="M75 123 L85 123" stroke="#4F6475" stroke-width="1.4"/>
+          <g transform="translate(177 72) scale(1.0)"><rect x="8" y="6" width="38" height="68" fill="#FFFFFF"/><circle cx="39" cy="42" r="2.5"/><path d="M0 74 L54 74"/></g>
+          <path d="M328 87 L328 133 C328 145 392 145 392 133 L392 87 Z" fill="#CBE3F3"/><ellipse cx="360.0" cy="87" rx="32.0" ry="9" fill="#FFFFFF"/>
+          <g transform="translate(481 75) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#FFFFFF"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <rect x="603" y="84" width="60" height="50" rx="8" fill="#FFFFFF"/><path d="M603 102 L663 102"/><circle cx="614" cy="93" r="2"/><circle cx="623" cy="93" r="2"/>
+          <g transform="translate(689 77) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#FFFFFF"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FFFFFF"/></g>
+          <g transform="translate(761 104) scale(0.42)"><circle cx="22" cy="14" r="12" fill="#FFFFFF"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FFFFFF"/></g>
+          <g transform="translate(780 80) scale(0.42)"><circle cx="22" cy="14" r="12" fill="#FFFFFF"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FFFFFF"/></g>
+          <g transform="translate(799 104) scale(0.42)"><circle cx="22" cy="14" r="12" fill="#FFFFFF"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FFFFFF"/></g>
+          <path d="M30 200 L850 200" fill="none"/>
+          <rect x="50" y="240" width="386" height="42" rx="10" fill="#EFF7FC"/>
+          <rect x="440" y="240" width="230" height="42" rx="10" fill="#CFC0F2"/>
+          <rect x="674" y="240" width="152" height="42" rx="10" fill="#FFFFFF"/>
+        </g>
+        <text class="a2aH" x="30" y="26">TEN WORKING DAYS, DRAWN TO SCALE</text>
+        <text class="a2aA" x="89.0" y="52" text-anchor="middle">1</text>
+        <text class="a2aA" x="167.0" y="52" text-anchor="middle">2</text>
+        <text class="a2aA" x="245.0" y="52" text-anchor="middle">3</text>
+        <text class="a2aA" x="323.0" y="52" text-anchor="middle">4</text>
+        <text class="a2aA" x="401.0" y="52" text-anchor="middle">5</text>
+        <text class="a2aA" x="479.0" y="52" text-anchor="middle">6</text>
+        <text class="a2aA" x="557.0" y="52" text-anchor="middle">7</text>
+        <text class="a2aA" x="635.0" y="52" text-anchor="middle">8</text>
+        <text class="a2aA" x="713.0" y="52" text-anchor="middle">9</text>
+        <text class="a2aA" x="791.0" y="52" text-anchor="middle">10</text>
+        <text class="a2aL" x="87" y="178" text-anchor="middle">ask, sketch</text>
+        <text class="a2aB" x="204" y="178" text-anchor="middle">wait for data access</text>
+        <text class="a2aL" x="360" y="178" text-anchor="middle">clean table</text>
+        <text class="a2aL" x="516" y="178" text-anchor="middle">job and checks</text>
+        <text class="a2aL" x="633" y="178" text-anchor="middle">page</text>
+        <text class="a2aB" x="711" y="178" text-anchor="middle">wait, test</text>
+        <text class="a2aL" x="789" y="178" text-anchor="middle">launch</text>
+        <text class="a2aH" x="30" y="226">THE SAME TEN DAYS, ADDED UP</text>
+        <text class="a2aH" x="243.0" y="264.5" text-anchor="middle">5 days of building</text>
+        <text class="a2aH" x="555.0" y="264.5" text-anchor="middle">3 days of waiting</text>
+        <text class="a2aH" x="750.0" y="264.5" text-anchor="middle">2 to ask and launch</text>
+        <text class="a2aN" x="30" y="312">Constructed Wrenfold plan. The lilac days depend on other people.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - ten days on the calendar hold five days of building</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>A time budget, and why it helps<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The book Shape Up calls this number an appetite. It says: "You can think of the appetite as a time budget for a standard team size." An estimate asks, "How long will this take?" A budget asks, "How much time is this worth to us?"</p><p>The book's rule is "fixed time, variable scope". Scope means what is included. When something takes longer than you planned, the end date stays and something leaves the plan.</p><p>We use ten working days. It is long enough to build something real. It is also short enough that you will still remember why you started.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Count the waiting<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Write the days when you depend on another person, before you write the days when you build.</p><table class="clean">
+          <thead><tr><th>You wait for</th><th>Ask today</th><th>Use the time to</th></tr></thead>
+          <tbody>
+            <tr><td>Access to the data</td><td>The data engineer: how long does a request usually take?</td><td>Build on public data with the same shape</td></tr>
+            <tr><td>Your user</td><td>The crew lead: when can I have 15 minutes?</td><td>Draw the page on paper</td></tr>
+            <tr><td>A permission</td><td>Your manager: who must agree to this?</td><td>Write the definitions</td></tr>
+          </tbody>
+        </table><p>Send the requests on day 1. A request sent on day 4 uses up the same waiting time, and by then you need the answer.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>When you have only two hours a day<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Many people do this beside their normal work. Then ten working days are about 20 hours, so plan 20 hours and not 80. Keep the end date and cut more: two stations instead of five, or a spreadsheet instead of a page. A longer calendar is the tempting answer. It usually brings more requests with it.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>A number first, and then a design.</strong> Basecamp, a software company, wrote about how it plans in its book Shape Up. One pair of sentences explains the difference: "Estimates start with a design and end with a number. Appetites start with a number and end with a design." That is one company's way of working, for teams that build software. The order also suits one analyst with ten days: first the number, then what fits.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers the smallest whole version</span>
+      <h2>Thin, and complete from end to end</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">The smallest version still does the whole job. Data comes in, somebody checks it, an answer comes out, a page shows it, and one person uses it. Keep all five and make each one thin.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two pipelines drawn as pipes. Above, a very large data drum with a wide pipe that stops. The check, the answer and the page are empty outlines, and the crew lead gets nothing. Below, a small drum, one check, the answer 101, a small page and the crew lead are joined by one thin lilac pipe from end to end.">
+        <defs>
+          <filter id="a2bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a2bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a2bB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a2bL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a2bN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a2bR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a2bS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+          .a2bV { font: 800 18px Inter, sans-serif; fill: #143F5E; }
+        </style>
+        <g filter="url(#a2bSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M34 49 L34 123 C34 135 158 135 158 123 L158 49 Z" fill="#CBE3F3"/><ellipse cx="96.0" cy="49" rx="62.0" ry="9" fill="#FFFFFF"/>
+          <path d="M164 72 L214 72 M164 102 L214 102" fill="none" stroke-width="3"/>
+          <path d="M214 64 L214 110" fill="none" stroke="#991B1B" stroke-width="5"/>
+          <rect x="236" y="62" width="62" height="50" rx="10" fill="none" stroke="#4F6475" stroke-dasharray="6 5"/>
+          <rect x="384" y="62" width="84" height="50" rx="10" fill="none" stroke="#4F6475" stroke-dasharray="6 5"/>
+          <rect x="550" y="52" width="112" height="70" rx="10" fill="none" stroke="#4F6475" stroke-dasharray="6 5"/>
+          <g transform="translate(770 52) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#FFFFFF"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FFFFFF"/></g>
+          <path d="M30 172 L850 172" fill="none"/>
+          <path d="M66 227 L66 267 C66 279 126 279 126 267 L126 227 Z" fill="#CBE3F3"/><ellipse cx="96.0" cy="227" rx="30.0" ry="9" fill="#FFFFFF"/>
+          <path d="M132 248 L226 248" fill="none" stroke="#CFC0F2" stroke-width="9"/>
+          <g transform="translate(232 213) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#FFFFFF"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M306 248 L374 248" fill="none" stroke="#CFC0F2" stroke-width="9"/>
+          <rect x="382" y="226" width="88" height="44" rx="8" fill="#FFFFFF"/>
+          <path d="M478 248 L542 248" fill="none" stroke="#CFC0F2" stroke-width="9"/>
+          <rect x="550" y="210" width="112" height="76" rx="8" fill="#FFFFFF"/><path d="M550 228 L662 228"/><circle cx="561" cy="219" r="2"/><circle cx="570" cy="219" r="2"/>
+          <rect x="566" y="238" width="80" height="10" rx="6" fill="#CFC0F2"/>
+          <rect x="566" y="254" width="60" height="10" rx="6" fill="#CBE3F3"/>
+          <rect x="566" y="270" width="44" height="8" rx="6" fill="#CBE3F3"/>
+          <path d="M670 248 L748 248" fill="none" stroke="#CFC0F2" stroke-width="9"/>
+          <g transform="translate(770 214) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CFC0F2"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CFC0F2"/></g>
+        </g>
+        <text class="a2bR" x="30" y="26">ONE PERFECT LAYER</text>
+        <text class="a2bL" x="96" y="152" text-anchor="middle">every table, all cleaned</text>
+        <text class="a2bS" x="267" y="152" text-anchor="middle">no check</text>
+        <text class="a2bS" x="426" y="152" text-anchor="middle">no answer</text>
+        <text class="a2bS" x="606" y="152" text-anchor="middle">no page</text>
+        <text class="a2bR" x="792" y="152" text-anchor="middle">still waiting</text>
+        <text class="a2bB" x="30" y="198">ONE THIN LINE</text>
+        <text class="a2bV" x="426" y="255" text-anchor="middle">101</text>
+        <text class="a2bL" x="96" y="304" text-anchor="middle">data: one file a day</text>
+        <text class="a2bL" x="267" y="304" text-anchor="middle">one check</text>
+        <text class="a2bL" x="426" y="304" text-anchor="middle">one simple rule</text>
+        <text class="a2bL" x="606" y="304" text-anchor="middle">five numbers</text>
+        <text class="a2bB" x="792" y="304" text-anchor="middle">the crew lead</text>
+        <text class="a2bN" x="30" y="334">101 is the real answer for station 030 on 9 May 2021, from a 50% sample of trips.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - a wide pipe that stops gives the crew lead nothing, a thin one that arrives gives an answer</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Five parts, each as small as it can be<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Part</th><th>Thin version</th><th>What we left for later</th></tr></thead>
+          <tbody>
+            <tr><td>Data</td><td>One trip file a day, five stations</td><td>Every station</td></tr>
+            <tr><td>Check</td><td>Is yesterday's file there?</td><td>The other checks, in session 5</td></tr>
+            <tr><td>Answer</td><td>The average of the last three days</td><td>A forecast model</td></tr>
+            <tr><td>Page</td><td>Five numbers and a date</td><td>A map, filters, a logo</td></tr>
+            <tr><td>User</td><td>The crew lead</td><td>Everybody else, until it works for one</td></tr>
+          </tbody>
+        </table><p>Join the five parts as early as you can, even if you type the first numbers by hand. The first joined version may be ugly. It shows you which part is hard while you still have time to cut.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>What thin must never mean<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Thin is about how much the product covers. It is never permission to be careless. Five stations with correct numbers are thin. All the stations with numbers nobody has checked are a risk to the person who trusts them.</p><p>Keep three things in every version: a correct number, the date it is for, and the name of the role to ask.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Writing it as a specification<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>For a first product with one user, one page is enough. When several people will build it, or somebody must sign for it, you need more detail. Then see <a href="https://phoebefu6.github.io/learn-requirements-specs-with-phoebe/">Requirements and Specs</a>. The plan you write today is a good first page for it.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The table that was never finished.</strong> At constructed Wrenfold, the analyst first planned to clean every table in the trip system before starting on a page. After three days the crew lead asked to see something. There was nothing to see. The analyst stopped, took one file and five stations, and wrote the five numbers on a plain page by the next afternoon. The crew lead looked at it and asked for the station names beside the numbers. No amount of cleaning would have shown that.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers the not-now list</span>
+      <h2>Not now is a promise to look again</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A cut idea comes back every week if you only say no. Write it down with a reason, and write what would bring it back. Some reasons can be numbers.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 344" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Average miss in bikes per station per day for four simple rules. Average of three days 20.7, average of seven days 21.4, yesterday only 22.9, same day last week 33.3. A fifth row, a machine learning model, is an empty dashed bar because nobody has tested one.">
+        <defs>
+          <filter id="a2cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a2cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a2cA { font: 700 11px Inter, sans-serif; fill: #143F5E; }
+          .a2cB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a2cH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a2cL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a2cN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a2cS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a2cSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M250 46 L250 290" fill="none"/>
+          <rect x="252" y="56" width="289.8" height="30" rx="6" fill="#CFC0F2"/>
+          <rect x="252" y="104" width="299.59999999999997" height="30" rx="6" fill="#CBE3F3"/>
+          <rect x="252" y="152" width="320.59999999999997" height="30" rx="6" fill="#CBE3F3"/>
+          <rect x="252" y="200" width="466.19999999999993" height="30" rx="6" fill="#CBE3F3"/>
+          <rect x="252" y="248" width="590" height="30" rx="10" fill="#FFFFFF" stroke-dasharray="6 5"/>
+        </g>
+        <text class="a2cH" x="30" y="28">HOW FAR OFF IS EACH SIMPLE RULE?</text>
+        <text class="a2cS" x="850" y="28" text-anchor="end">average miss, bikes per station per day</text>
+        <text class="a2cB" x="238" y="75" text-anchor="end">average of three days</text>
+        <text class="a2cB" x="553.8" y="76">20.7</text>
+        <text class="a2cL" x="238" y="123" text-anchor="end">average of seven days</text>
+        <text class="a2cA" x="563.5999999999999" y="124">21.4</text>
+        <text class="a2cL" x="238" y="171" text-anchor="end">yesterday only</text>
+        <text class="a2cA" x="584.5999999999999" y="172">22.9</text>
+        <text class="a2cL" x="238" y="219" text-anchor="end">same day last week</text>
+        <text class="a2cA" x="730.1999999999999" y="220">33.3</text>
+        <text class="a2cL" x="238" y="267" text-anchor="end">machine learning model</text>
+        <text class="a2cS" x="264" y="267.0">not tested, so we do not know</text>
+        <text class="a2cN" x="30" y="316">Real trips, May 2021, a 50% sample. The first three rules: 150 station-days each. The fourth: 115.</text>
+        <text class="a2cN" x="30" y="334">Shorter is better.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the three-day average is a fair start, and the model's place is empty because nobody tested it</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>The Wrenfold list<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Not now</th><th>Why</th><th>What brings it back</th></tr></thead>
+          <tbody>
+            <tr><td>Map</td><td>The crew knows where the stations are</td><td>A new crew member cannot find one</td></tr>
+            <tr><td>Weather</td><td>It needs a second source, and we have not shown that it helps</td><td>We find that large misses go together with the weather</td></tr>
+            <tr><td>Phone alerts</td><td>The crew lead can open a page before the van leaves</td><td>They want the number, and forget to open the page</td></tr>
+            <tr><td>All stations</td><td>Five are enough to learn whether the page is used</td><td>They use the five for two weeks and ask for a sixth by name</td></tr>
+            <tr><td>Forecast model</td><td>A simple rule is a fair start</td><td>A test on past days shows a clear gain</td></tr>
+          </tbody>
+        </table><p>Look at the third column. Each line is something you could see happen. "Later" and "phase two" are not conditions, because nobody can tell when they are true.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Someone asks for more in week one<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>They will, and it is a good sign. Do four things, in this order.</p><ol><li>Thank them, and ask what they would decide with it.</li><li>Write it on the list while they watch, with their role beside it.</li><li>Say when you will read the list together: after the first two weeks of use.</li><li>If it truly cannot wait, ask what should leave the plan to make room. The ten days stay ten.</li></ol><p>For more on choosing and on saying no, see <a href="https://phoebefu6.github.io/learn-product-thinking-with-phoebe/">Product Thinking</a>.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>What the model numbers do and do not say<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The three-day average misses by 20.7 bikes. That is a real miss: over the month, one of these stations had about 87 counted trips a day. So there is room to improve.</p><p>The first three rules are close together. The gap between 20.7 and 21.4 is too small to argue about. The same day last week was clearly further off, although it was measured on fewer days.</p><p>We did not test a machine learning model. It may well do better. We cut it because the simple rule can reach the crew lead in ten days, and because it gives any later model a number to improve on.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>A request on day 3.</strong> At constructed Wrenfold, the operations planner saw the sketch and asked for every station in the city. The analyst asked what they would decide with it. The planner would use it to plan next season's routes. That is a different question, asked a few times a year. It went on the list with the planner's role beside it and a date to look again. The planner was content with that, and the plan did not move.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Your plan on one page</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Take your sentence from session 1. Plan your own product, and keep everything on one page. If you are using the bike data, plan your own version of the Wrenfold page and choose your own cuts.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 262" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four steps. A pile of wishes, a strip of ten days with the waiting days marked, one thin line from data to a user, and then two results: the plan on one page and an open drawer that holds the ideas for later.">
+        <defs>
+          <filter id="a2dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a2dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a2dB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a2dL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a2dN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a2dS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a2dSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M36 78 L74 78 L90 94 L90 146 L36 146 Z" fill="#FFFFFF"/><path d="M74 78 L74 94 L90 94"/><path d="M48 108 L78 108" stroke="#4F6475" stroke-width="1.4"/><path d="M48 121 L64 121" stroke="#4F6475" stroke-width="1.4"/><path d="M48 134 L78 134" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M50 66 L88 66 L104 82 L104 134 L50 134 Z" fill="#EFF7FC"/><path d="M88 66 L88 82 L104 82"/><path d="M62 96 L92 96" stroke="#4F6475" stroke-width="1.4"/><path d="M62 109 L78 109" stroke="#4F6475" stroke-width="1.4"/><path d="M62 122 L92 122" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M64 54 L102 54 L118 70 L118 122 L64 122 Z" fill="#CBE3F3"/><path d="M102 54 L102 70 L118 70"/><path d="M76 84 L106 84" stroke="#4F6475" stroke-width="1.4"/><path d="M76 97 L92 97" stroke="#4F6475" stroke-width="1.4"/><path d="M76 110 L106 110" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M134 100 L178 100" marker-end="url(#a2dAr)"/>
+          <rect x="190" y="74" width="13" height="52" rx="6" fill="#CBE3F3"/>
+          <rect x="207" y="74" width="13" height="52" rx="6" fill="#CFC0F2"/>
+          <rect x="224" y="74" width="13" height="52" rx="6" fill="#CFC0F2"/>
+          <rect x="241" y="74" width="13" height="52" rx="6" fill="#CBE3F3"/>
+          <rect x="258" y="74" width="13" height="52" rx="6" fill="#CBE3F3"/>
+          <rect x="275" y="74" width="13" height="52" rx="6" fill="#CBE3F3"/>
+          <rect x="292" y="74" width="13" height="52" rx="6" fill="#CBE3F3"/>
+          <rect x="309" y="74" width="13" height="52" rx="6" fill="#CBE3F3"/>
+          <rect x="326" y="74" width="13" height="52" rx="6" fill="#CFC0F2"/>
+          <rect x="343" y="74" width="13" height="52" rx="6" fill="#CBE3F3"/>
+          <path d="M370 100 L414 100" marker-end="url(#a2dAr)"/>
+          <path d="M424 89 L424 113 C424 125 460 125 460 113 L460 89 Z" fill="#CBE3F3"/><ellipse cx="442.0" cy="89" rx="18.0" ry="9" fill="#FFFFFF"/>
+          <path d="M465 101 L481 101" fill="none"/>
+          <g transform="translate(484 80) scale(0.6)"><circle cx="35" cy="35" r="23" fill="#FFFFFF"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M530 101 L544 101" fill="none"/>
+          <rect x="548" y="78" width="58" height="44" rx="8" fill="#FFFFFF"/><path d="M548 96 L606 96"/><circle cx="559" cy="87" r="2"/><circle cx="568" cy="87" r="2"/>
+          <path d="M611 101 L625 101" fill="none"/>
+          <g transform="translate(630 78) scale(0.7)"><circle cx="22" cy="14" r="12" fill="#CBE3F3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CBE3F3"/></g>
+          <path d="M672 92 L714 72" fill="none" marker-end="url(#a2dAr)"/>
+          <path d="M672 110 L714 130" fill="none" marker-end="url(#a2dAr)" stroke-dasharray="6 5"/>
+          <path d="M728 22 L770 22 L786 38 L786 94 L728 94 Z" fill="#CFC0F2"/><path d="M770 22 L770 38 L786 38"/><path d="M740 52 L774 52" stroke="#4F6475" stroke-width="1.4"/><path d="M740 65 L760 65" stroke="#4F6475" stroke-width="1.4"/><path d="M740 78 L774 78" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M740 112 L748 112 L764 128 L764 146 L740 146 Z" fill="#FFFFFF"/><path d="M748 112 L748 128 L764 128"/>
+          <path d="M770 108 L778 108 L794 124 L794 142 L770 142 Z" fill="#EFF7FC"/><path d="M778 108 L778 124 L794 124"/>
+          <rect x="726" y="130" width="82" height="34" rx="6" fill="#FFFFFF"/>
+          <path d="M758 147 L776 147" fill="none"/>
+        </g>
+        <text class="a2dL" x="78" y="176" text-anchor="middle">Every wish</text>
+        <text class="a2dS" x="78" y="194" text-anchor="middle">5 min</text>
+        <text class="a2dL" x="274" y="176" text-anchor="middle">Ten days, with waits</text>
+        <text class="a2dS" x="274" y="194" text-anchor="middle">6 min</text>
+        <text class="a2dL" x="542" y="176" text-anchor="middle">One thin line</text>
+        <text class="a2dS" x="542" y="194" text-anchor="middle">6 min</text>
+        <text class="a2dB" x="798" y="62">The plan</text>
+        <text class="a2dL" x="817" y="152">Not now</text>
+        <text class="a2dS" x="782" y="194" text-anchor="middle">5 min</text>
+        <text class="a2dN" x="30" y="240">Write the waiting days first. What is left is your building time.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - every wish ends in the plan or in the drawer, and none is lost</figcaption>
+    </figure>
+
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Empty your head.</strong> Five minutes. Write everything the product could do, one idea on each line. Include the ideas other people gave you. Do not judge them yet.</p>
+      </div>
+      <div class="step">
+        <p><strong>Draw ten boxes and mark the waits.</strong> Six minutes. Draw ten boxes in a row, one for each working day. Colour the days when you wait for access or for a person. Then place your building days in the boxes that are left.</p>
+        <div class="prompt-box good"><span class="label">★ Wrenfold's ten days</span>Day 1       Ask for access. Sketch the page.
+Days 2-3    WAIT for access. Practise on public data.
+Days 4-5    One clean table, five stations.
+Days 6-7    The job and its checks.
+Day 8       The page.
+Day 9       WAIT for the crew lead. Test for 15 minutes.
+Day 10      Launch. Tell people who to call.</div>
+      </div>
+      <div class="step">
+        <p><strong>Draw one thin line.</strong> Six minutes. Data, check, answer, page, one user. Write the smallest honest version of each. If the five do not fit in your building days, make a part thinner. Do not remove one.</p>
+        <div class="prompt-box good"><span class="label">★ Wrenfold's thin line</span>Data:    one trip file a day, five stations
+Check:   is yesterday's file there?
+Answer:  average of the last three days
+Page:    five numbers, with the date
+User:    the crew lead</div>
+      </div>
+      <div class="step">
+        <p><strong>Move the rest to "not now".</strong> Five minutes. Each idea gets one reason and one thing that would bring it back. Read the list to a partner. They ask of each line, "How will you notice?"</p>
+        <div class="prompt-box good"><span class="label">★ Two finished lines</span>Phone alerts.  Why not now: they can open a page.
+               Back when: they want the number and
+               forget to open the page.
+Forecast model. Why not now: the three-day average
+               misses by 20.7 bikes, a fair start.
+               Back when: a test on past days shows
+               a clear gain.</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A plan that will not end</span>Phase 1: collect and clean all data (4 to 6 weeks)
+Phase 2: build dashboard, map, alerts and forecast
+Phase 3: show it to users
+
+When does one person get one answer?</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 3</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Show the plan to your user and to your manager. Ask each of them, "Is anything on the not-now list impossible to live without for two weeks?"</li>
+      <li>Find out who can give you access to the data, and how long a request usually takes. Correct your waiting days.</li>
+      <li>Book 15 minutes with your user now, for the day of your first test.</li>
+      <li>Put a date in your calendar, two weeks after launch, to read the not-now list again.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and session 2 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">1 · On day 6 you see that the page will take two days longer than planned. What fits a time budget?</p>
+      <button class="qopt" type="button">A · Move the launch by two days and tell everyone</button>
+      <button class="qopt" type="button">B · Work late for two evenings to keep the full plan</button>
+      <button class="qopt" type="button">C · Launch the clean table first and add the page next month</button>
+      <button class="qopt" type="button">D · Keep the date and make the page simpler, with five numbers and no filters</button>
+      <p class="qwhy">The time is fixed and the content can change. A simpler page still gives the user an answer. A table without a page leaves the line unfinished.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="1">
+      <p class="qtext">2 · Which first version is thin and complete?</p>
+      <button class="qopt" type="button">A · A clean table of every station, with full documentation</button>
+      <button class="qopt" type="button">B · One file, one check, five numbers on a plain page, used by one person</button>
+      <button class="qopt" type="button">C · A beautiful page with example numbers, ready for real data</button>
+      <button class="qopt" type="button">D · A tested forecast model in a notebook, with charts</button>
+      <p class="qwhy">It goes all the way from data to a person who uses it. Each of the others is good work on one part, and nobody can make a decision with it yet.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">3 · A colleague says, "A three-day average is too simple. You need machine learning." What is the fairest reply?</p>
+      <button class="qopt" type="button">A · "Models do not help with data like this"</button>
+      <button class="qopt" type="button">B · "You are right, we will wait until the model is ready"</button>
+      <button class="qopt" type="button">C · "We have not tested one. The average misses by 20.7 bikes, and a model can try to do better later"</button>
+      <button class="qopt" type="button">D · "The users would not understand a model"</button>
+      <p class="qwhy">It says what was measured and what was not. The simple rule can ship now, and its miss becomes the number that a later model must improve.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Time budget, and fixed time with variable scope</span><span class="note">Basecamp, Shape Up, Set Boundaries, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">How far off each simple rule is</span><span class="note">Computed from HSL Helsinki trips, May 2021, CC BY 4.0: a 50% sample of the five busiest stations</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">A machine learning model</span><span class="note">Not tested. We make no claim about how well one would do</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Wrenfold, its ten-day plan and its not-now list</span><span class="note">Constructed for teaching</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Session 2 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Time first</b><span>Ten working days. The date stays and the content changes.</span></div>
+      <div class="cheat-item"><b>Mark the waits</b><span>Access and people come first on the calendar.</span></div>
+      <div class="cheat-item"><b>One thin line</b><span>Data, check, answer, page, one user. Keep all five.</span></div>
+      <div class="cheat-item"><b>Thin is not careless</b><span>Fewer stations, and every number correct.</span></div>
+      <div class="cheat-item"><b>Not now</b><span>A reason, and something that would bring it back.</span></div>
+      <div class="cheat-item"><b>More in week one</b><span>Thank them, write it down, name the day you will look again.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>You have a plan and ten days. Session 3 starts with the part that most often surprises people: the data. You will write down what one row is and what counts, and find out who looks after it.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Session 2 of 8 · learn-ship-first-data-product-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="a1-pick-one-question.html">← Prev: Pick one question</a> &nbsp;·&nbsp; <a href="a3-get-data-you-can-trust.html">Next: Get data you can trust →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

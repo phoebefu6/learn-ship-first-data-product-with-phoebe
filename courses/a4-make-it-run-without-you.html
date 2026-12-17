@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 4 of 8. Turn a notebook into one file that takes a date, run it for two past days, run one day twice to compare, and set the time it starts.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Make it run without you - learn ship first data product with phoebe">
+<meta property="og:description" content="Session 4 of 8. Turn a notebook into one file that takes a date, run it for two past days, run one day twice to compare, and set the time it starts.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/courses/a4-make-it-run-without-you.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Make it run without you - learn ship first data product with phoebe">
+<meta name="twitter:description" content="Session 4 of 8. Turn a notebook into one file that takes a date, run it for two past days, run one day twice to compare, and set the time it starts.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-ship-first-data-product-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Session 4 · Make it run without you - learn ship first data product with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-ship-first-data-product-with-phoebe</a> / Session 4 of 8</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Ship Your First Data Product · Session 4 of 8</div>
+    <h1>Make it run <span class="accent">without you</span></h1>
+    <p class="sub">Today the answer exists because you open a notebook and run it. On the day you are ill, there is no answer. A job is the same work in a form that can start without you. It needs three things: one file that runs from top to bottom, a time to start, and a result that stays the same when it runs twice.</p>
+    <div class="chip-row">
+      <span class="chip level">🟡 Intermediate</span>
+      <span class="chip audience">Anyone with a notebook or a sheet that works</span>
+      <span class="chip audience">No engineering experience needed</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · From notebook to job</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: two runs without help</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">In session 3 you made one clean table and wrote down its definitions. Today the work on that table learns to run by itself. The example is <strong>Wrenfold, a constructed bike-share company</strong>, and its clock times are constructed too. The trips are real: Helsinki, May 2021. If you do not write code, there is a spreadsheet route in every part.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A job that has run for two past days without help, gave the same answer when one day ran twice, and has a start time. In a spreadsheet, it is a written 5-minute routine that another person has followed twice.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers one file that takes a date</span>
+      <h2>From notebook to job</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A notebook is good for finding an answer. It is a weak place to repeat one. You can run its cells in any order, and it remembers values from code you have already changed or deleted.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 356" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="On the left, a notebook with four cells. The run numbers beside them are 7, 3, 9 and 4, and red lines jump between the cells in that order. On the right, a job: a date goes in at the top, four steps run straight down, and one answer page comes out.">
+        <defs>
+          <filter id="a4aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4aB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a4aH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a4aL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a4aR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a4aS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a4aSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="80" y="48" width="230" height="226" rx="6" fill="#FFFFFF"/>
+          <rect x="94" y="62" width="202" height="40" rx="5" fill="#EFF7FC"/>
+          <rect x="94" y="114" width="202" height="40" rx="5" fill="#EFF7FC"/>
+          <rect x="94" y="166" width="202" height="40" rx="5" fill="#EFF7FC"/>
+          <rect x="94" y="218" width="202" height="40" rx="5" fill="#EFF7FC"/>
+          <path d="M316 134 C346 140 346 228 318 236" fill="none" marker-end="url(#a4aAr)" stroke="#991B1B"/>
+          <path d="M316 246 C412 246 412 76 318 78" fill="none" marker-end="url(#a4aAr)" stroke="#991B1B"/>
+          <path d="M316 88 C372 92 372 182 318 186" fill="none" marker-end="url(#a4aAr)" stroke="#991B1B"/>
+          <path d="M440 40 L440 316" fill="none" stroke-dasharray="6 5"/>
+          <rect x="470" y="62" width="136" height="40" rx="20" fill="#CFC0F2"/>
+          <path d="M610 82 L634 82" marker-end="url(#a4aAr)"/>
+          <rect x="640" y="48" width="210" height="206" rx="6" fill="#F4F0FD"/>
+          <rect x="654" y="58" width="182" height="28" rx="5" fill="#FFFFFF"/>
+          <rect x="654" y="110" width="182" height="28" rx="5" fill="#FFFFFF"/>
+          <rect x="654" y="162" width="182" height="28" rx="5" fill="#FFFFFF"/>
+          <rect x="654" y="214" width="182" height="28" rx="5" fill="#FFFFFF"/>
+          <path d="M745 90 L745 106" marker-end="url(#a4aAr)"/>
+          <path d="M745 142 L745 158" marker-end="url(#a4aAr)"/>
+          <path d="M745 194 L745 210" marker-end="url(#a4aAr)"/>
+          <path d="M745 258 L745 276" marker-end="url(#a4aAr)"/>
+          <path d="M720 280 L754 280 L770 296 L770 338 L720 338 Z" fill="#CFC0F2"/><path d="M754 280 L754 296 L770 296"/><path d="M732 310 L758 310" stroke="#4F6475" stroke-width="1.4"/><path d="M732 323 L744 323" stroke="#4F6475" stroke-width="1.4"/>
+        </g>
+        <text class="a4aH" x="30" y="28">A NOTEBOOK</text>
+        <text class="a4aL" x="106" y="85.5">load the file</text>
+        <text class="a4aR" x="68" y="87" text-anchor="end">[7]</text>
+        <text class="a4aL" x="106" y="137.5">count the trips</text>
+        <text class="a4aR" x="68" y="139" text-anchor="end">[3]</text>
+        <text class="a4aL" x="106" y="189.5">average three days</text>
+        <text class="a4aR" x="68" y="191" text-anchor="end">[9]</text>
+        <text class="a4aL" x="106" y="241.5">save the answer</text>
+        <text class="a4aR" x="68" y="243" text-anchor="end">[4]</text>
+        <text class="a4aS" x="80" y="296">The number is the order you ran it.</text>
+        <text class="a4aR" x="80" y="314">Old values stay in memory.</text>
+        <text class="a4aB" x="470" y="28">A JOB</text>
+        <text class="a4aB" x="538.0" y="85.5" text-anchor="middle">today = 9 May</text>
+        <text class="a4aL" x="666" y="75.5">load the file</text>
+        <text class="a4aL" x="666" y="127.5">count the trips</text>
+        <text class="a4aL" x="666" y="179.5">average three days</text>
+        <text class="a4aL" x="666" y="231.5">save the answer</text>
+        <text class="a4aL" x="708" y="314" text-anchor="end">one answer, for 9 May</text>
+        <text class="a4aS" x="470" y="136">The date goes in.</text>
+        <text class="a4aS" x="470" y="152">Change it, and any</text>
+        <text class="a4aS" x="470" y="168">past day runs again.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the notebook depends on the order you clicked, the job has one order</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>Four changes to your notebook<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Work down this list. The calculation stays the same.</p><table class="clean">
+          <thead><tr><th>Change</th><th>In code</th><th>In a spreadsheet</th></tr></thead>
+          <tbody>
+            <tr><td>One order</td><td>One .py file, from top to bottom</td><td>Numbered steps on the first sheet</td></tr>
+            <tr><td>The date goes in</td><td><code>--today</code> when you start it</td><td>One cell called "today"</td></tr>
+            <tr><td>No work by hand</td><td>Read the file by its date</td><td>Paste to the same place each time</td></tr>
+            <tr><td>Save the answer</td><td>Write one answer file</td><td>One sheet holds only the answer</td></tr>
+          </tbody>
+        </table><p>First restart the notebook and run every cell in order. If it stops, you have found a value that lived only in memory.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>The date is an input<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>This line in the starter product lets you choose the day. When you say nothing, it uses the real date.</p><pre><code>    p.add_argument("--today", type=date.fromisoformat, default=date.today())</code></pre><p>Now you can run any past day again, for a test or after a repair:</p><pre><code>python refresh.py --today 2021-05-09</code></pre><p>Never write "yesterday" into the middle of the work. Work it out once, at the top, from the date that came in.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>When a job grows<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>One file is enough for one answer. When several jobs wait for each other, you have a pipeline, which is a chain of jobs. How to design one is in <a href="https://phoebefu6.github.io/learn-data-pipelines-with-phoebe/">Data Pipelines</a>. A tool that manages many jobs can wait until you have many jobs.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The cell that was no longer there.</strong> At constructed Wrenfold, the analyst's notebook gave a good answer every day for a week. Then the computer restarted and the notebook stopped at the third cell. It needed a list of stations from a cell the analyst had deleted days before. The list had stayed in memory all that time. The analyst moved the work into one file that afternoon, and the file could not hide anything.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers who starts it, and when</span>
+      <h2>A start time with room on both sides</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A schedule is an instruction to a computer: start this job at this time. Choose a time after the data arrives and before the person needs the answer. Leave room on both sides, because files come late and repairs take time.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 316" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A timeline from 5:00 to 8:00, drawn to scale. The trip file lands at about 5:40. The job runs at 6:15. The crew lead reads the page at 7:00. The stations must be full by 8:00. There are 35 minutes between the file and the job, and 45 minutes between the job and the reader.">
+        <defs>
+          <filter id="a4bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4bA { font: 700 11px Inter, sans-serif; fill: #143F5E; }
+          .a4bB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a4bH { font: 800 12px Inter, sans-serif; fill: #152735; }
+          .a4bL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a4bN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a4bS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a4bSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M60 180 L836 180" fill="none"/>
+          <path d="M60.0 174 L60.0 186" fill="none"/>
+          <path d="M312.0 174 L312.0 186" fill="none"/>
+          <path d="M564.0 174 L564.0 186" fill="none"/>
+          <path d="M816.0 174 L816.0 186" fill="none"/>
+          <path d="M201.0 88 L239.0 88 L255.0 104 L255.0 154 L201.0 154 Z" fill="#FFFFFF"/><path d="M239.0 88 L239.0 104 L255.0 104"/><path d="M213.0 118 L243.0 118" stroke="#4F6475" stroke-width="1.4"/><path d="M213.0 131 L229.0 131" stroke="#4F6475" stroke-width="1.4"/><path d="M213.0 144 L243.0 144" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M228.0 160 L228.0 180" fill="none"/>
+          <circle cx="375.0" cy="122" r="24" fill="#CFC0F2"/>
+          <path d="M375.0 122 L375.0 106.4" fill="none" stroke-width="3"/>
+          <path d="M375.0 122 L385.8 124.4" fill="none" stroke-width="3"/>
+          <path d="M375.0 152 L375.0 180" fill="none"/>
+          <g transform="translate(542.0 90) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#EFF7FC"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#EFF7FC"/></g>
+          <path d="M564.0 160 L564.0 180" fill="none"/>
+          <rect x="786.0" y="118" width="60" height="36" rx="3" fill="#CBE3F3"/><circle cx="794.0" cy="126" r="2"/><circle cx="794.0" cy="146" r="2"/><circle cx="838.0" cy="126" r="2"/><circle cx="838.0" cy="146" r="2"/>
+          <path d="M816.0 160 L816.0 180" fill="none"/>
+          <rect x="228.0" y="222" width="141.0" height="18" rx="6" fill="#CFC0F2"/>
+          <rect x="375.0" y="222" width="189.0" height="18" rx="6" fill="#F4F0FD"/>
+        </g>
+        <text class="a4bH" x="30" y="28">ONE MORNING AT WRENFOLD</text>
+        <text class="a4bS" x="60.0" y="204" text-anchor="middle">5:00</text>
+        <text class="a4bS" x="312.0" y="204" text-anchor="middle">6:00</text>
+        <text class="a4bS" x="564.0" y="204" text-anchor="middle">7:00</text>
+        <text class="a4bS" x="816.0" y="204" text-anchor="middle">8:00</text>
+        <text class="a4bL" x="228.0" y="60" text-anchor="middle">file lands</text>
+        <text class="a4bS" x="228.0" y="77" text-anchor="middle">about 5:40</text>
+        <text class="a4bB" x="375.0" y="60" text-anchor="middle">job runs</text>
+        <text class="a4bA" x="375.0" y="77" text-anchor="middle">6:15</text>
+        <text class="a4bL" x="564.0" y="60" text-anchor="middle">crew lead reads</text>
+        <text class="a4bS" x="564.0" y="77" text-anchor="middle">7:00</text>
+        <text class="a4bL" x="816.0" y="60" text-anchor="middle">stations full</text>
+        <text class="a4bS" x="816.0" y="77" text-anchor="middle">8:00</text>
+        <text class="a4bA" x="298.5" y="260" text-anchor="middle">35 minutes for a late file</text>
+        <text class="a4bA" x="399.0" y="260">45 minutes to repair something</text>
+        <text class="a4bN" x="30" y="296">Constructed times, drawn to scale. Find your own two times before you choose the third.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - thirty-five minutes for a late file, forty-five to repair something</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Who starts it?<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Four choices do the same work. Take the one your company already allows.</p><table class="clean">
+          <thead><tr><th>It starts from</th><th>Good when</th><th>Know this first</th></tr></thead>
+          <tbody>
+            <tr><td>Your company's scheduler</td><td>The data is company data</td><td>Ask the data engineer for one slot, and who sees a failure</td></tr>
+            <tr><td>Your own computer's scheduler</td><td>You are testing for a week</td><td>The computer must be on and awake at that time</td></tr>
+            <tr><td>GitHub Actions, which runs jobs from a code folder kept online</td><td>The data is public</td><td>Starts can be late, and times are in UTC</td></tr>
+            <tr><td>A spreadsheet</td><td>You do not write code</td><td>A fixed 5-minute routine, or a scheduled data refresh if your tool offers one</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Read the example schedule<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>This is from the starter's <code>schedule-example.yml</code>. The first number is the minute and the second is the hour.</p><pre><code>on:
+  schedule:
+    - cron: "17 3 * * *"   # 03:17 UTC every day. Work out your own local time.
+  workflow_dispatch:        # adds a button to run it by hand</code></pre><p><strong>It is a pattern for your own data.</strong> The starter's trips are from May 2021, so on a normal day it needs <code>--today</code>. We ran it with today's real date and it said, correctly:</p><pre><code>HELD: The trip file for 2026-12-16 has not arrived.</code></pre>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>What GitHub says about its schedule<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>GitHub's documentation names four things to plan for. A run can be delayed when GitHub is busy. Times are in UTC, the world's reference clock, unless you set something else. The shortest gap between runs is five minutes. In a public repository, which is a code folder anyone can read, schedules stop after 60 days without activity.</p><p>"Today" is also taken from the computer that runs the job. At 6:15 in Singapore, the date in UTC is still yesterday. Send the date in if that matters to you. Setting up a repository is in <a href="https://phoebefu6.github.io/learn-github-for-builders-with-phoebe/">GitHub for Builders</a>.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The same schedule, one hour earlier.</strong> The example starts at 03:17 UTC. On Helsinki's clock that is 06:17 in May and 05:17 in December, because the local clock changes and UTC does not. Put it beside the constructed file that lands at about 5:40. In May the job runs after the file. In December it runs before it, and finds nothing. Check your start time twice a year if your clocks change.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers safe to run twice</span>
+      <h2>Run it again, get the same answer</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">One day your job will run twice. Somebody presses the button, or the first run stops halfway. The second run should replace the answer. It must never add to it.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two ways to save. On the left, each run adds rows to the answer: after one run station 030 has 101 bikes, after two runs it has 202. On the right, each run writes a second file and then swaps it with the old one. The crew lead always sees one whole answer, and station 030 says 101 after both runs.">
+        <defs>
+          <filter id="a4cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4cA { font: 700 11px Inter, sans-serif; fill: #143F5E; }
+          .a4cB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a4cL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a4cN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a4cR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a4cS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+          .a4cV { font: 800 18px Inter, sans-serif; fill: #143F5E; }
+        </style>
+        <g filter="url(#a4cSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M50 246 L310 246" fill="none"/>
+          <rect x="84" y="166" width="70" height="80" rx="6" fill="#CBE3F3"/>
+          <rect x="206" y="166" width="70" height="80" rx="6" fill="#CBE3F3"/>
+          <rect x="206" y="82" width="70" height="80" rx="6" fill="#FEF2F2"/>
+          <path d="M350 40 L350 290" fill="none" stroke-dasharray="6 5"/>
+          <g transform="translate(384 106) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#CFC0F2"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M460 141 L494 141" marker-end="url(#a4cAr)"/>
+          <path d="M502 104 L546 104 L562 120 L562 178 L502 178 Z" fill="#FFFFFF"/><path d="M546 104 L546 120 L562 120"/><path d="M514 134 L550 134" stroke="#4F6475" stroke-width="1.4"/><path d="M514 147 L536 147" stroke="#4F6475" stroke-width="1.4"/><path d="M514 160 L550 160" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M568 120 C592 92 620 92 642 116" fill="none" marker-end="url(#a4cAr)"/>
+          <path d="M650 104 L694 104 L710 120 L710 178 L650 178 Z" fill="#CFC0F2"/><path d="M694 104 L694 120 L710 120"/><path d="M662 134 L698 134" stroke="#4F6475" stroke-width="1.4"/><path d="M662 147 L684 147" stroke="#4F6475" stroke-width="1.4"/><path d="M662 160 L698 160" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M784 141 L718 141" marker-end="url(#a4cAr)"/>
+          <g transform="translate(792 106) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#EFF7FC"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#EFF7FC"/></g>
+        </g>
+        <text class="a4cR" x="30" y="28">EACH RUN ADDS</text>
+        <text class="a4cV" x="119" y="154" text-anchor="middle">101</text>
+        <text class="a4cL" x="119" y="268" text-anchor="middle">first run</text>
+        <text class="a4cV" x="241" y="70" text-anchor="middle">202</text>
+        <text class="a4cR" x="241" y="268" text-anchor="middle">second run</text>
+        <text class="a4cB" x="380" y="28">EACH RUN REPLACES</text>
+        <text class="a4cL" x="419" y="196" text-anchor="middle">the job</text>
+        <text class="a4cL" x="532" y="196" text-anchor="middle">second file</text>
+        <text class="a4cS" x="532" y="213" text-anchor="middle">being written</text>
+        <text class="a4cB" x="606" y="84" text-anchor="middle">swap</text>
+        <text class="a4cB" x="680" y="196" text-anchor="middle">the answer</text>
+        <text class="a4cA" x="680" y="213" text-anchor="middle">101, both times</text>
+        <text class="a4cL" x="814" y="196" text-anchor="middle">crew lead</text>
+        <text class="a4cN" x="380" y="252">The swap is one step. A reader sees the old answer or</text>
+        <text class="a4cN" x="380" y="270">the new one, and never half a file.</text>
+        <text class="a4cN" x="30" y="318">Station 030 on 9 May. Real trips, a 50% sample.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - adding doubles the answer, swapping keeps it at 101</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Write beside it, then swap<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The starter writes to a second file and swaps it when it is complete.</p><pre><code>def write_safely(text, path):
+    """Write to a second file, then swap. A reader never sees a half-written file."""
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(text, encoding="utf-8")
+    os.replace(tmp, path)</code></pre><p>The last line renames the file. Python's documentation says that on the same file system a successful rename happens in one step.</p><p>In a spreadsheet, clear yesterday's rows before you paste. If you paste below them, the same day can be counted twice.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Leave a note each time<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>A job that runs alone should say that it ran. The starter writes a small file, <code>status.json</code>, on every run. This is one of ours:</p><pre><code>{
+  "checked_for": "2021-05-09",
+  "ok": true,
+  "problems": [],
+  "ran_at": "2026-12-17T11:20:52"
+}</code></pre><p>Session 5 fills in "problems", and session 6 shows the note to your reader. In a spreadsheet, add one line each day: the date, the time and your initials.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Passwords stay out of the code<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>If your job needs a password or a key, do not type it into the file. Streamlit, a tool for making data pages, says it plainly: "Storing unencrypted secrets in a git repository is a bad practice." A git repository keeps every old version, so deleting the line later does not remove it.</p><p>Schedulers have a protected place for secrets, and the job reads them from there. Ask the data engineer which place your company uses. If a password was ever in your notebook, change that password.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>We ran 9 May twice.</strong> We started the starter product for 9 May 2021, kept a copy of the answer, and started it again. The two answer files were the same, line by line: 101, 85, 69, 58 and 51 bikes. Only the note was different, because it holds the time of the run. Then we joined the two answers, as a job that adds would do. Station 030 went from 101 to 202. Each row still looked normal.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Two runs without help</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Use your own notebook or sheet. If it is not ready, practise on the <a href="https://github.com/phoebefu6/learn-ship-first-data-product-with-phoebe/tree/main/starter">starter folder</a>. Work on a copy, so that the old way still works tomorrow.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four steps as one drawing. A pile of notebook pages becomes one job. The job runs for two past days and gives 87 for 8 May and 101 for 9 May. 9 May runs a second time and the two answers are compared. Then a clock is set to start the job.">
+        <defs>
+          <filter id="a4dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="12" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#152735" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4dB { font: 800 12px Inter, sans-serif; fill: #4E3A8C; }
+          .a4dL { font: 600 12px Inter, sans-serif; fill: #152735; }
+          .a4dN { font: 400 12px Inter, sans-serif; fill: #4F6475; }
+          .a4dS { font: 400 11px Inter, sans-serif; fill: #4F6475; }
+        </style>
+        <g filter="url(#a4dSk)" fill="none" stroke="#152735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M34 112 L68 112 L84 128 L84 174 L34 174 Z" fill="#FFFFFF"/><path d="M68 112 L68 128 L84 128"/><path d="M46 142 L72 142" stroke="#4F6475" stroke-width="1.4"/><path d="M46 155 L58 155" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M46 102 L80 102 L96 118 L96 164 L46 164 Z" fill="#EFF7FC"/><path d="M80 102 L80 118 L96 118"/><path d="M58 132 L84 132" stroke="#4F6475" stroke-width="1.4"/><path d="M58 145 L70 145" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M58 92 L92 92 L108 108 L108 154 L58 154 Z" fill="#CBE3F3"/><path d="M92 92 L92 108 L108 108"/><path d="M70 122 L96 122" stroke="#4F6475" stroke-width="1.4"/><path d="M70 135 L82 135" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M116 124 L160 124" marker-end="url(#a4dAr)"/>
+          <path d="M172 84 L222 84 L238 100 L238 166 L172 166 Z" fill="#CFC0F2"/><path d="M222 84 L222 100 L238 100"/><path d="M184 114 L226 114" stroke="#4F6475" stroke-width="1.4"/><path d="M184 127 L212 127" stroke="#4F6475" stroke-width="1.4"/><path d="M184 140 L226 140" stroke="#4F6475" stroke-width="1.4"/><path d="M184 153 L212 153" stroke="#4F6475" stroke-width="1.4"/>
+          <path d="M246 112 C280 104 290 66 326 62" fill="none" marker-end="url(#a4dAr)"/>
+          <path d="M246 124 L326 132" fill="none" marker-end="url(#a4dAr)"/>
+          <path d="M246 138 C280 148 290 194 326 200" fill="none" marker-end="url(#a4dAr)"/>
+          <rect x="334" y="42" width="170" height="40" rx="10" fill="#FFFFFF"/>
+          <rect x="334" y="112" width="170" height="40" rx="10" fill="#FFFFFF"/>
+          <rect x="334" y="180" width="170" height="40" rx="10" fill="#FFFFFF"/>
+          <path d="M510 132 C544 136 544 196 510 200" fill="none" stroke="#4E3A8C"/>
+          <path d="M634 132 L700 132" marker-end="url(#a4dAr)"/>
+          <circle cx="752" cy="132" r="40" fill="#CFC0F2"/>
+          <path d="M752 132 L752 106.0" fill="none" stroke-width="3"/>
+          <path d="M752 132 L770.0 136.0" fill="none" stroke-width="3"/>
+        </g>
+        <text class="a4dL" x="72" y="196" text-anchor="middle">Your notebook</text>
+        <text class="a4dB" x="205" y="196" text-anchor="middle">One job</text>
+        <text class="a4dS" x="205" y="213" text-anchor="middle">8 min</text>
+        <text class="a4dL" x="346" y="65.5">8 May gives 87</text>
+        <text class="a4dL" x="346" y="135.5">9 May gives 101</text>
+        <text class="a4dL" x="346" y="203.5">9 May again, 101</text>
+        <text class="a4dL" x="419" y="244" text-anchor="middle">Two days, then one again</text>
+        <text class="a4dS" x="419" y="261" text-anchor="middle">4 min and 4 min</text>
+        <text class="a4dB" x="546" y="170">the same?</text>
+        <text class="a4dL" x="752" y="196" text-anchor="middle">Set the start time</text>
+        <text class="a4dS" x="752" y="213" text-anchor="middle">6 min</text>
+        <text class="a4dN" x="30" y="284">If 9 May gives two different answers, repair that before you set the clock.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - one job, two past days, one day repeated, then a clock</figcaption>
+    </figure>
+
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Make it one job.</strong> Eight minutes. Restart your notebook and run it from the top. Copy the cells that matter into one file, in order. Put the date at the top and save one answer. In a spreadsheet, write the steps so that a colleague could follow them.</p>
+        <div class="prompt-box good"><span class="label">★ The Wrenfold routine, spreadsheet route</span>1. Set the cell "today" to today's date.
+2. Clear the sheet "trips". Paste the last three days.
+3. Keep trips of 60 seconds or more.
+4. Refresh the pivot: from_station by day.
+5. Check that "answer" shows five stations.
+6. Write the date, the time and your initials in "log".</div>
+      </div>
+      <div class="step">
+        <p><strong>Run two past days.</strong> Four minutes. Choose two days where you know the answer, from your ten-day test in session 1. Do not touch anything while it runs. The starter needs its libraries first: the two install lines are in its README file.</p>
+        <div class="prompt-box good"><span class="label">★ The starter, two past days</span>python refresh.py --today 2021-05-08
+OK            (in answer.csv, station 030 has 87)
+python refresh.py --today 2021-05-09
+OK            (in answer.csv, station 030 has 101)</div>
+      </div>
+      <div class="step">
+        <p><strong>Run one day again and compare.</strong> Four minutes. Keep a copy of the answer, run the same day, and compare the two. On a Mac or Linux, <code>diff</code> prints nothing when two files are the same. On Windows, open both files side by side.</p>
+        <div class="prompt-box good"><span class="label">★ The same day twice</span>cp out/answer.csv first.csv
+python refresh.py --today 2021-05-09
+OK
+diff first.csv out/answer.csv
+                        (nothing printed: they are the same)</div>
+      </div>
+      <div class="step">
+        <p><strong>Set the start time.</strong> Six minutes. Write down when the data arrives and when the person reads. Choose a time between them, and who or what starts the job. If you cannot set it today, write the request and send it.</p>
+        <div class="prompt-box good"><span class="label">★ The request to the data engineer</span>Please start refresh.py every day at 6:15 local time.
+The trip file lands at about 5:40. The crew lead reads
+the page at 7:00. It is safe to run twice.
+If it fails, tell me. The note is in out/status.json.</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A job that still needs you</span>Open the notebook. Run cells 1 to 4, then 7.
+Skip 5 unless it is Monday.
+Change the date in cell 2 and in cell 6.</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 5</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Let the job run on two real mornings. Do not help it. Look at the answer and the note afterwards.</li>
+      <li>Run three of the ten past days from session 1. Do you get the same answers as you did by hand?</li>
+      <li>Search your files for passwords and keys. Move each one to a protected place, and change it if it was ever shared.</li>
+      <li>Ask a colleague to start the job from your written steps. Note every question they ask, and add the answer to the steps.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and session 4 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="1">
+      <p class="qtext">1 · Your notebook gives the right answer every day on your computer. A colleague runs it from the top and it stops at cell 3. What is the likely cause?</p>
+      <button class="qopt" type="button">A · Their computer is too slow for it</button>
+      <button class="qopt" type="button">B · Yours holds a value from a cell you changed or deleted</button>
+      <button class="qopt" type="button">C · The data is different on their screen</button>
+      <button class="qopt" type="button">D · They should run the cells in another order</button>
+      <p class="qwhy">A notebook keeps old values in memory. Restart it and run every cell in order, and you will see the same stop. One file that runs from top to bottom cannot hide this.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">2 · The file lands at about 5:40, and people read the page at 7:00. Which start time is the best first choice?</p>
+      <button class="qopt" type="button">A · 5:41, so the answer is ready early</button>
+      <button class="qopt" type="button">B · 6:58, so the data is as new as possible</button>
+      <button class="qopt" type="button">C · 6:15, with time before it and after it</button>
+      <button class="qopt" type="button">D · Every five minutes from midnight</button>
+      <p class="qwhy">At 5:41 a file that is two minutes late is missed. At 6:58 there is no time to repair anything. A start in the middle allows for both problems.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">3 · The job stopped halfway this morning, and someone started it again. Which design lets you stay calm?</p>
+      <button class="qopt" type="button">A · Each run writes a new file and swaps it with the old one</button>
+      <button class="qopt" type="button">B · Each run adds its rows below the rows already there</button>
+      <button class="qopt" type="button">C · The job refuses to start twice on the same day</button>
+      <button class="qopt" type="button">D · The job sends you an email when it begins</button>
+      <p class="qwhy">When a run replaces the answer, a second run repairs the first. Adding rows doubles the numbers. Refusing to start leaves the half-finished answer where it is.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Two past days, one day repeated, and the real-date message</span><span class="note">Run by us in a copy of the starter product, December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">How GitHub's schedule behaves</span><span class="note">GitHub documentation on the schedule event, read at source, in our own words</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Swapping a file in one step</span><span class="note">Python documentation on os.replace, read at source, in our own words</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Secrets in a git repository</span><span class="note">Streamlit documentation on secrets, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">The station numbers</span><span class="note">Computed from HSL Helsinki trips, May 2021, CC BY 4.0: a 50% sample of the five busiest stations</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Wrenfold, its clock times and its notebook</span><span class="note">Constructed for teaching</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Session 4 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>One file, one order</b><span>Top to bottom. Nothing lives only in memory.</span></div>
+      <div class="cheat-item"><b>The date goes in</b><span>Use --today, or one cell, so any past day can run again.</span></div>
+      <div class="cheat-item"><b>Room on both sides</b><span>After the data lands, before the person reads.</span></div>
+      <div class="cheat-item"><b>Replace, never add</b><span>Write a second file, then swap.</span></div>
+      <div class="cheat-item"><b>Leave a note</b><span>When it ran, for which day, and whether it was fine.</span></div>
+      <div class="cheat-item"><b>Secrets stay outside</b><span>Never in the code, never in the notebook.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>Your job now runs without you, and that includes the mornings when the file is late or half empty. Session 5 teaches it to notice.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Session 4 of 8 · learn-ship-first-data-product-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="a3-get-data-you-can-trust.html">← Prev: Get data you can trust</a> &nbsp;·&nbsp; <a href="a5-catch-the-bad-morning.html">Next: Catch the bad morning →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>
